@@ -1,0 +1,48 @@
+pipeline {
+    agent any
+    stages {
+        stage('Checkout') {
+            steps {
+                git url: 'https://github.com/Shiva-programmer-2008/Consumption_Forecast.git' 
+            }
+        }
+        stage('Setup Environment') {
+            steps {
+                echo "Creating virtual environment..."
+                bat 'C:\\Users\\Windows\\AppData\\Local\\Programs\\Python\\Python312\\python.exe -m venv venv'
+                echo "Activating virtual environment..."
+                bat 'call venv\\Scripts\\activate.bat'
+                echo "Installing dependencies..."
+                bat 'venv\\Scripts\\pip.exe install -r requirements.txt'
+            }
+        }
+        stage('Check Installed Packages') {
+            steps {
+                echo "Listing installed packages..."
+                bat 'venv\\Scripts\\pip.exe list'
+            }
+        }
+        stage('Run Tests') {
+            steps {
+                echo "Running tests..."
+                bat '''
+                call venv\\Scripts\\activate.bat
+                python -m unittest discover -s tests -v > output.log 2>&1
+                type output.log
+                '''
+            }
+        }
+        stage('Deploy') {
+            steps {
+                echo "Deploying application..."
+                // Add your deployment steps here
+            }
+        }
+    }
+    post {
+        always {
+            echo "Cleaning up workspace..."
+            cleanWs()
+        }
+    }
+}

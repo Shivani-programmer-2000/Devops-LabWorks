@@ -1,0 +1,1001 @@
+﻿P_ID,DATE_WISE,AGE,GENDER,P_LOCATION,SYMPTOMS,TABLET_PRESCIBED,DOSAGE,FREQUENCY,DURATION
+1,01-07-2023,38,Male,Tadipatri,Vomitings,Ondansetron,200,Every 10 hours,As needed
+2,02-07-2023,54,Female,Gooty,Headache,Ibuprofen,200,Every 4 hours,4 days
+3,03-07-2023,3,Male,Tadipatri,Sore throat,Acetaminophen,400,Every 2 hours,3 days
+4,04-07-2023,47,Male,Rayadug,Sinusitis,Amoxicillin,10,Every 7 hours,As needed
+5,05-07-2023,50,Female,Guntakal,Dry Cough,Dextromethorphan,20,Every 7 hours,4 days
+6,06-07-2023,53,Female,Rayadug,Wet Cough,Guaifenesin,400,Every 6 hours,2 days 
+7,07-07-2023,70,Female,Anantapur,Ear Fungal Infection,Clotrimazole,400,Every 10 hours,3 days
+8,08-07-2023,60,Male,Guntakal,Nose Bleeding,Oxymetazoline (nasal spray),40,Every 7 hours,3 days
+9,09-07-2023,20,Female,Rayadug,Ear Bleeding,Ciprofloxacin (ear drops),500,Every 2 hours,7 days
+10,10-07-2023,49,Female,Pamidi,Ear pain,Analgesic ,100,Every 4 hours,Until resolved
+11,11-07-2023,12,Male,Kalyanadurgam,Ear pain,Analgesic ,100,Every 4 hours,Until resolved
+12,12-07-2023,41,Male,Pamidi,Dry Cough,Dextromethorphan,10,Every 6 hours,Until resolved
+13,13-07-2023,32,Female,Pamidi,Ear Bleeding,Ciprofloxacin (ear drops),40,Every 6 hours,4 days
+14,14-07-2023,48,Male,Kalyanadurgam,Nose Bleeding,Oxymetazoline (nasal spray),400,Every 2 hours, 12 days
+15,15-07-2023,57,Male,Tadipatri,Sinusitis,Amoxicillin,500,Every 2 hours,7 days
+16,16-07-2023,40,Male,Gooty,Sore throat,Acetaminophen,40,Every 4 hours,As needed
+17,17-07-2023,66,Male,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 7 hours,3 days
+18,18-07-2023,64,Male,Pamidi,Nose Bleeding,Oxymetazoline (nasal spray),100,Every 4 hours,7 days
+19,19-07-2023,9,Female,Gooty,Ear pain,Analgesic ,400,Every 4 hours,7 days
+20,20-07-2023,50,Female,Guntakal,Ear pain,Analgesic ,40,Every 6 hours,2 days 
+21,21-07-2023,20,Male,Tadipatri,Ear pain,Analgesic ,10,Every 12 hours, 12 days
+22,22-07-2023,23,Male,Pamidi,Headache,Ibuprofen,40,Every 10 hours,3 days
+23,23-07-2023,56,Female,Guntakal,Sore throat,Acetaminophen,10,Every 7 hours,7 days
+24,24-07-2023,72,Female,Guntakal,Dry Cough,Dextromethorphan,20,Every 7 hours,2 days 
+25,25-07-2023,61,Female,Kalyanadurgam,Headache,Ibuprofen,500,Every 2 hours,7 days
+26,26-07-2023,3,Male,Guntakal,Sinusitis,Amoxicillin,400,Every 6 hours,2 days 
+27,27-07-2023,7,Male,Tadipatri,Sore throat,Acetaminophen,200,Every 12 hours,2 days 
+28,28-07-2023,45,Female,Anantapur,Ear pain,Analgesic ,500,Every 4 hours, 12 days
+29,29-07-2023,34,Male,Rayadug,Sore throat,Acetaminophen,400,Every 4 hours,4 days
+30,30-07-2023,16,Male,Gooty,Vomitings,Ondansetron,200,Every 4 hours,As needed
+31,31-07-2023,65,Male,Guntakal,Ear Fungal Infection,Clotrimazole,100,Every 12 hours,3 days
+32,01-08-2023,31,Male,Guntakal,Ear pain,Analgesic ,40,Every 12 hours,4 days
+33,02-08-2023,39,Male,Gooty,Sore throat,Acetaminophen,400,Every 2 hours, 12 days
+34,03-08-2023,42,Female,Gooty,Wet Cough,Guaifenesin,10,Every 2 hours,3 days
+35,04-08-2023,57,Male,Gooty,Sore throat,Acetaminophen,100,Every 6 hours,7 days
+36,05-08-2023,28,Female,Tadipatri,Ear pain,Analgesic ,200,Every 2 hours,7 days
+37,06-08-2023,41,Female,Tadipatri,Nose Bleeding,Oxymetazoline (nasal spray),400,Every 4 hours, 12 days
+38,07-08-2023,55,Male,Kalyanadurgam,Sore throat,Acetaminophen,20,Every 12 hours, 12 days
+39,08-08-2023,52,Female,Anantapur,Wet Cough,Guaifenesin,40,Every 4 hours,4 days
+40,09-08-2023,52,Female,Tadipatri,Vomitings,Ondansetron,100,Every 4 hours,As needed
+41,10-08-2023,56,Female,Gooty,Wet Cough,Guaifenesin,10,Every 4 hours,7 days
+42,11-08-2023,53,Male,Tadipatri,Sore throat,Acetaminophen,40,Every 2 hours, 12 days
+43,12-08-2023,38,Male,Rayadug,Sinusitis,Amoxicillin,400,Every 2 hours,2 days 
+44,13-08-2023,17,Male,Guntakal,Sore throat,Acetaminophen,500,Every 12 hours,As needed
+45,14-08-2023,26,Male,Rayadug,Nose Bleeding,Oxymetazoline (nasal spray),40,Every 2 hours,7 days
+46,15-08-2023,58,Male,Anantapur,Dry Cough,Dextromethorphan,200,Every 4 hours,3 days
+47,16-08-2023,11,Female,Anantapur,Ear Fungal Infection,Clotrimazole,100,Every 12 hours,2 days 
+48,17-08-2023,61,Female,Guntakal,Nose Bleeding,Oxymetazoline (nasal spray),400,Every 10 hours,3 days
+49,18-08-2023,55,Male,Rayadug,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 10 hours,3 days
+50,19-08-2023,19,Female,Pamidi,Headache,Ibuprofen,100,Every 4 hours,3 days
+51,20-08-2023,71,Female,Guntakal,Dry Cough,Dextromethorphan,20,Every 10 hours,7 days
+52,21-08-2023,8,Female,Rayadug,Sinusitis,Amoxicillin,10,Every 7 hours,Until resolved
+53,22-08-2023,62,Female,Anantapur,Sinusitis,Amoxicillin,20,Every 7 hours,3 days
+54,23-08-2023,41,Male,Anantapur,Headache,Ibuprofen,20,Every 4 hours,4 days
+55,24-08-2023,3,Male,Gooty,Headache,Ibuprofen,100,Every 4 hours,Until resolved
+56,25-08-2023,23,Male,Kalyanadurgam,Sinusitis,Amoxicillin,400,Every 2 hours,3 days
+57,26-08-2023,32,Female,Pamidi,Sinusitis,Amoxicillin,100,Every 4 hours,Until resolved
+58,27-08-2023,61,Female,Tadipatri,Sinusitis,Amoxicillin,200,Every 7 hours, 12 days
+59,28-08-2023,46,Male,Guntakal,Vomitings,Ondansetron,500,Every 7 hours,Until resolved
+60,29-08-2023,73,Female,Tadipatri,sore throat,Acetaminophen,500,Every 6 hours,4 days
+61,30-08-2023,51,Male,Kalyanadurgam,Dry Cough,Dextromethorphan,500,Every 2 hours,Until resolved
+62,31-08-2023,69,Male,Pamidi,Ear pain,Analgesic ,500,Every 10 hours,3 days
+63,01-09-2023,41,Male,Pamidi,Nose Bleeding,Oxymetazoline (nasal spray),100,Every 10 hours,2 days 
+64,02-09-2023,31,Female,Tadipatri,Ear pain,Analgesic ,400,Every 12 hours,Until resolved
+65,03-09-2023,52,Male,Rayadug,Wet Cough,Guaifenesin,10,Every 4 hours,3 days
+66,04-09-2023,34,Female,Rayadug,Headache,Ibuprofen,400,Every 2 hours,3 days
+67,05-09-2023,40,Male,Tadipatri,Sinusitis,Amoxicillin,400,Every 7 hours,3 days
+68,06-09-2023,54,Female,Rayadug,Wet Cough,Guaifenesin,200,Every 6 hours,2 days 
+69,07-09-2023,60,Male,Pamidi,Vomitings,Ondansetron,40,Every 2 hours, 12 days
+70,08-09-2023,62,Male,Kalyanadurgam,Ear pain,Analgesic ,40,Every 7 hours,7 days
+71,09-09-2023,73,Male,Tadipatri,Nose Bleeding,Oxymetazoline (nasal spray),20,Every 12 hours,As needed
+72,10-09-2023,71,Female,Rayadug,sore throat,Acetaminophen,500,Every 2 hours,As needed
+73,11-09-2023,23,Female,Gooty,Wet Cough,Guaifenesin,100,Every 6 hours,3 days
+74,12-09-2023,31,Female,Anantapur,Headache,Ibuprofen,100,Every 4 hours,3 days
+75,13-09-2023,65,Male,Pamidi,sore throat,Acetaminophen,40,Every 4 hours,2 days 
+76,14-09-2023,17,Female,Anantapur,Nose Bleeding,Oxymetazoline (nasal spray),20,Every 4 hours,7 days
+77,15-09-2023,7,Male,Guntakal,Ear pain,Analgesic ,20,Every 4 hours,2 days 
+78,16-09-2023,67,Male,Tadipatri,sore throat,Acetaminophen,500,Every 6 hours,2 days 
+79,17-09-2023,23,Male,Rayadug,Ear Fungal Infection,Clotrimazole,20,Every 4 hours,As needed
+80,18-09-2023,54,Male,Tadipatri,Dry Cough,Dextromethorphan,10,Every 4 hours,3 days
+81,19-09-2023,55,Male,Guntakal,Sinusitis,Amoxicillin,100,Every 6 hours,4 days
+82,20-09-2023,37,Male,Anantapur,Nose Bleeding,Oxymetazoline (nasal spray),10,Every 4 hours,7 days
+83,21-09-2023,12,Female,Gooty,Ear Fungal Infection,Clotrimazole,10,Every 12 hours,Until resolved
+84,22-09-2023,20,Male,Guntakal,Dry Cough,Dextromethorphan,10,Every 10 hours,3 days
+85,23-09-2023,54,Male,Tadipatri,Ear Bleeding,Ciprofloxacin (ear drops),100,Every 12 hours,7 days
+86,24-09-2023,6,Female,Kalyanadurgam,Dry Cough,Dextromethorphan,20,Every 4 hours,7 days
+87,25-09-2023,36,Female,Guntakal,Ear Bleeding,Ciprofloxacin (ear drops),10,Every 7 hours,7 days
+88,26-09-2023,9,Female,Anantapur,sore throat,Acetaminophen,10,Every 6 hours,3 days
+89,27-09-2023,37,Male,Pamidi,Ear Bleeding,Ciprofloxacin (ear drops),10,Every 4 hours,2 days 
+90,28-09-2023,11,Female,Anantapur,Vomitings,Ondansetron,100,Every 4 hours,Until resolved
+91,29-09-2023,10,Female,Tadipatri,Nose Bleeding,Oxymetazoline (nasal spray),10,Every 4 hours,As needed
+92,30-09-2023,30,Male,Gooty,Dry Cough,Dextromethorphan,10,Every 12 hours,As needed
+93,01-10-2023,41,Male,Rayadug,sore throat,Acetaminophen,40,Every 10 hours,As needed
+94,02-10-2023,52,Male,Kalyanadurgam,Vomitings,Ondansetron,200,Every 7 hours,3 days
+95,03-10-2023,7,Male,Tadipatri,Wet Cough,Guaifenesin,500,Every 10 hours,As needed
+96,04-10-2023,68,Male,Kalyanadurgam,Headache,Ibuprofen,100,Every 12 hours,4 days
+97,05-10-2023,48,Male,Guntakal,Ear pain,Analgesic ,200,Every 10 hours, 12 days
+98,06-10-2023,20,Male,Rayadug,Wet Cough,Guaifenesin,100,Every 6 hours,3 days
+99,07-10-2023,55,Male,Anantapur,Vomitings,Ondansetron,40,Every 2 hours, 12 days
+100,08-10-2023,18,Female,Guntakal,Ear Bleeding,Ciprofloxacin (ear drops),10,Every 4 hours,2 days 
+101,09-10-2023,65,Female,Pamidi,Headache,Ibuprofen,100,Every 2 hours,4 days
+102,10-10-2023,13,Male,Guntakal,Ear Fungal Infection,Clotrimazole,500,Every 6 hours,7 days
+103,11-10-2023,20,Male,Tadipatri,Wet Cough,Guaifenesin,10,Every 10 hours,2 days 
+104,12-10-2023,55,Female,Rayadug,Headache,Ibuprofen,500,Every 12 hours,2 days 
+105,13-10-2023,19,Female,Anantapur,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 12 hours,3 days
+106,14-10-2023,44,Male,Kalyanadurgam,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 4 hours,2 days 
+107,15-10-2023,18,Male,Kalyanadurgam,Ear pain,Analgesic ,200,Every 12 hours,3 days
+108,16-10-2023,17,Male,Anantapur,Nose Bleeding,Oxymetazoline (nasal spray),400,Every 12 hours,7 days
+109,17-10-2023,6,Female,Kalyanadurgam,Sinusitis,Amoxicillin,40,Every 4 hours,Until resolved
+110,18-10-2023,39,Male,Tadipatri,Headache,Ibuprofen,200,Every 4 hours,Until resolved
+111,19-10-2023,8,Male,Kalyanadurgam,Sinusitis,Amoxicillin,40,Every 10 hours,7 days
+112,20-10-2023,22,Male,Guntakal,Vomitings,Ondansetron,100,Every 6 hours,Until resolved
+113,21-10-2023,30,Female,Pamidi,Headache,Ibuprofen,20,Every 12 hours,7 days
+114,22-10-2023,54,Male,Anantapur,Wet Cough,Guaifenesin,40,Every 10 hours,2 days 
+115,23-10-2023,50,Male,Gooty,Headache,Ibuprofen,10,Every 4 hours,7 days
+116,24-10-2023,55,Female,Pamidi,Ear pain,Analgesic ,20,Every 6 hours, 12 days
+117,25-10-2023,54,Male,Kalyanadurgam,Ear Bleeding,Ciprofloxacin (ear drops),100,Every 6 hours, 12 days
+118,26-10-2023,15,Female,Gooty,sore throat,Acetaminophen,500,Every 4 hours,7 days
+119,27-10-2023,35,Male,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),100,Every 7 hours, 12 days
+120,28-10-2023,18,Female,Kalyanadurgam,Headache,Ibuprofen,400,Every 10 hours,2 days 
+121,29-10-2023,11,Male,Kalyanadurgam,Ear pain,Analgesic ,20,Every 4 hours,As needed
+122,30-10-2023,25,Male,Gooty,Ear Fungal Infection,Clotrimazole,100,Every 6 hours,Until resolved
+123,31-10-2023,13,Male,Guntakal,Sinusitis,Amoxicillin,10,Every 7 hours, 12 days
+124,01-11-2023,30,Female,Guntakal,Dry Cough,Dextromethorphan,20,Every 4 hours,3 days
+125,02-11-2023,15,Female,Gooty,sore throat,Acetaminophen,10,Every 6 hours,2 days 
+126,03-11-2023,73,Male,Guntakal,sore throat,Acetaminophen,20,Every 6 hours,4 days
+127,04-11-2023,43,Female,Pamidi,Sinusitis,Amoxicillin,400,Every 6 hours,As needed
+128,05-11-2023,73,Female,Gooty,Nose Bleeding,Oxymetazoline (nasal spray),400,Every 6 hours,7 days
+129,06-11-2023,40,Female,Tadipatri,Headache,Ibuprofen,40,Every 12 hours, 12 days
+130,07-11-2023,26,Female,Pamidi,Ear pain,Analgesic ,500,Every 4 hours,2 days 
+131,08-11-2023,37,Female,Guntakal,Wet Cough,Guaifenesin,20,Every 4 hours,4 days
+132,09-11-2023,69,Female,Gooty,Ear pain,Analgesic ,20,Every 4 hours,7 days
+133,10-11-2023,55,Female,Kalyanadurgam,Vomitings,Ondansetron,40,Every 12 hours, 12 days
+134,11-11-2023,73,Male,Guntakal,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 4 hours,Until resolved
+135,12-11-2023,4,Female,Gooty,sore throat,Acetaminophen,500,Every 2 hours,Until resolved
+136,13-11-2023,13,Female,Gooty,Nose Bleeding,Oxymetazoline (nasal spray),20,Every 2 hours,4 days
+137,14-11-2023,3,Female,Gooty,sore throat,Acetaminophen,400,Every 7 hours,3 days
+138,15-11-2023,73,Male,Guntakal,Vomitings,Ondansetron,40,Every 6 hours,Until resolved
+139,16-11-2023,13,Female,Pamidi,Ear pain,Analgesic ,20,Every 6 hours,As needed
+140,17-11-2023,7,Male,Tadipatri,Sinusitis,Amoxicillin,200,Every 12 hours,4 days
+141,18-11-2023,19,Male,Rayadug,Wet Cough,Guaifenesin,10,Every 7 hours,As needed
+142,19-11-2023,27,Male,Guntakal,Sinusitis,Amoxicillin,200,Every 6 hours,Until resolved
+143,20-11-2023,38,Female,Pamidi,sore throat,Acetaminophen,400,Every 4 hours, 12 days
+144,21-11-2023,5,Female,Anantapur,sore throat,Acetaminophen,200,Every 7 hours,3 days
+145,22-11-2023,16,Female,Kalyanadurgam,Ear Bleeding,Ciprofloxacin (ear drops),100,Every 2 hours, 12 days
+146,23-11-2023,60,Male,Rayadug,Headache,Ibuprofen,200,Every 7 hours, 12 days
+147,24-11-2023,13,Female,Gooty,Wet Cough,Guaifenesin,100,Every 2 hours,As needed
+148,25-11-2023,10,Male,Gooty,Headache,Ibuprofen,20,Every 12 hours, 12 days
+149,26-11-2023,65,Male,Anantapur,Ear Fungal Infection,Clotrimazole,200,Every 10 hours, 12 days
+150,27-11-2023,31,Female,Tadipatri,Vomitings,Ondansetron,200,Every 12 hours,7 days
+151,28-11-2023,30,Male,Pamidi,Dry Cough,Dextromethorphan,200,Every 6 hours, 12 days
+152,29-11-2023,29,Male,Kalyanadurgam,sore throat,Acetaminophen,100,Every 10 hours,As needed
+153,30-11-2023,9,Female,Rayadug,Ear Fungal Infection,Clotrimazole,20,Every 2 hours,2 days 
+154,01-12-2023,58,Male,Kalyanadurgam,Headache,Ibuprofen,10,Every 12 hours,As needed
+155,02-12-2023,59,Male,Tadipatri,Wet Cough,Guaifenesin,20,Every 12 hours,4 days
+156,03-12-2023,20,Female,Tadipatri,Sinusitis,Amoxicillin,40,Every 4 hours,Until resolved
+157,04-12-2023,21,Female,Pamidi,Wet Cough,Guaifenesin,20,Every 4 hours,2 days 
+158,05-12-2023,32,Male,Gooty,Vomitings,Ondansetron,500,Every 4 hours, 12 days
+159,06-12-2023,54,Female,Kalyanadurgam,Sinusitis,Amoxicillin,500,Every 4 hours,As needed
+160,07-12-2023,46,Male,Tadipatri,Ear Fungal Infection,Clotrimazole,40,Every 2 hours,2 days 
+161,08-12-2023,17,Male,Rayadug,Ear Fungal Infection,Clotrimazole,20,Every 6 hours,3 days
+162,09-12-2023,30,Female,Pamidi,Headache,Ibuprofen,40,Every 12 hours,Until resolved
+163,10-12-2023,59,Male,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),40,Every 10 hours, 12 days
+164,11-12-2023,5,Male,Tadipatri,Sinusitis,Amoxicillin,40,Every 4 hours, 12 days
+165,12-12-2023,47,Female,Anantapur,Nose Bleeding,Oxymetazoline (nasal spray),500,Every 2 hours,2 days 
+166,13-12-2023,15,Male,Pamidi,Ear Fungal Infection,Clotrimazole,500,Every 2 hours,4 days
+167,14-12-2023,25,Female,Pamidi,sore throat,Acetaminophen,400,Every 10 hours,2 days 
+168,15-12-2023,42,Female,Tadipatri,Headache,Ibuprofen,500,Every 10 hours, 12 days
+169,16-12-2023,24,Male,Pamidi,Ear Fungal Infection,Clotrimazole,40,Every 12 hours,4 days
+170,17-12-2023,71,Male,Kalyanadurgam,Ear Fungal Infection,Clotrimazole,40,Every 12 hours,7 days
+171,18-12-2023,65,Male,Anantapur,Dry Cough,Dextromethorphan,40,Every 7 hours,4 days
+172,19-12-2023,14,Male,Tadipatri,Dry Cough,Dextromethorphan,100,Every 6 hours,As needed
+173,20-12-2023,10,Male,Gooty,sore throat,Acetaminophen,200,Every 6 hours, 12 days
+174,21-12-2023,16,Female,Kalyanadurgam,Sinusitis,Amoxicillin,100,Every 4 hours, 12 days
+175,22-12-2023,53,Male,Anantapur,Vomitings,Ondansetron,200,Every 12 hours, 12 days
+176,23-12-2023,18,Female,Guntakal,Dry Cough,Dextromethorphan,500,Every 7 hours,4 days
+177,24-12-2023,73,Male,Kalyanadurgam,Ear Fungal Infection,Clotrimazole,100,Every 2 hours,Until resolved
+178,25-12-2023,42,Male,Kalyanadurgam,sore throat,Acetaminophen,100,Every 7 hours,3 days
+179,26-12-2023,23,Male,Rayadug,Headache,Ibuprofen,100,Every 10 hours,7 days
+180,27-12-2023,11,Female,Gooty,Wet Cough,Guaifenesin,20,Every 7 hours,7 days
+181,28-12-2023,54,Male,Kalyanadurgam,Wet Cough,Guaifenesin,100,Every 4 hours,Until resolved
+182,29-12-2023,11,Female,Pamidi,Dry Cough,Dextromethorphan,400,Every 12 hours,4 days
+183,30-12-2023,29,Female,Guntakal,Nose Bleeding,Oxymetazoline (nasal spray),200,Every 4 hours,7 days
+184,31-12-2023,66,Female,Rayadug,Sinusitis,Amoxicillin,500,Every 12 hours,2 days 
+185,01-01-2024,55,Male,Tadipatri,Vomitings,Ondansetron,400,Every 12 hours,As needed
+186,02-01-2024,15,Male,Kalyanadurgam,Ear Fungal Infection,Clotrimazole,10,Every 2 hours, 12 days
+187,03-01-2024,4,Male,Tadipatri,Ear pain,Analgesic ,400,Every 4 hours,4 days
+188,04-01-2024,75,Male,Gooty,Dry Cough,Dextromethorphan,100,Every 2 hours,3 days
+189,05-01-2024,60,Male,Kalyanadurgam,Ear Bleeding,Ciprofloxacin (ear drops),400,Every 4 hours,3 days
+190,06-01-2024,23,Female,Gooty,Dry Cough,Dextromethorphan,100,Every 2 hours,As needed
+191,07-01-2024,33,Female,Rayadug,Nose Bleeding,Oxymetazoline (nasal spray),10,Every 7 hours,4 days
+192,08-01-2024,10,Male,Guntakal,Dry Cough,Dextromethorphan,10,Every 6 hours,4 days
+193,09-01-2024,11,Male,Rayadug,Wet Cough,Guaifenesin,100,Every 4 hours,As needed
+194,10-01-2024,44,Male,Pamidi,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 10 hours,2 days 
+195,11-01-2024,42,Male,Rayadug,Ear Fungal Infection,Clotrimazole,200,Every 6 hours,3 days
+196,12-01-2024,74,Male,Rayadug,Nose Bleeding,Oxymetazoline (nasal spray),200,Every 2 hours, 12 days
+197,13-01-2024,43,Female,Anantapur,Sinusitis,Amoxicillin,400,Every 6 hours,7 days
+198,14-01-2024,54,Male,Guntakal,Wet Cough,Guaifenesin,400,Every 10 hours,2 days 
+199,15-01-2024,43,Male,Anantapur,Ear pain,Analgesic ,200,Every 6 hours,4 days
+200,16-01-2024,30,Male,Guntakal,Sinusitis,Amoxicillin,400,Every 2 hours,2 days 
+201,17-01-2024,53,Male,Pamidi,Sinusitis,Amoxicillin,200,Every 2 hours,7 days
+202,18-01-2024,7,Female,Pamidi,Wet Cough,Guaifenesin,500,Every 10 hours,Until resolved
+203,19-01-2024,6,Male,Pamidi,Ear Fungal Infection,Clotrimazole,500,Every 12 hours,2 days 
+204,20-01-2024,42,Male,Pamidi,Wet Cough,Guaifenesin,20,Every 6 hours,Until resolved
+205,21-01-2024,38,Female,Kalyanadurgam,sore throat,Acetaminophen,500,Every 4 hours, 12 days
+206,22-01-2024,52,Male,Pamidi,Dry Cough,Dextromethorphan,40,Every 10 hours,2 days 
+207,23-01-2024,30,Female,Rayadug,Nose Bleeding,Oxymetazoline (nasal spray),500,Every 7 hours,Until resolved
+208,24-01-2024,37,Male,Pamidi,Wet Cough,Guaifenesin,20,Every 7 hours,3 days
+209,25-01-2024,44,Female,Guntakal,Ear Fungal Infection,Clotrimazole,200,Every 2 hours,Until resolved
+210,26-01-2024,39,Male,Rayadug,Nose Bleeding,Oxymetazoline (nasal spray),10,Every 6 hours,As needed
+211,27-01-2024,23,Male,Tadipatri,Wet Cough,Guaifenesin,400,Every 6 hours,4 days
+212,28-01-2024,65,Male,Kalyanadurgam,Ear pain,Analgesic ,40,Every 4 hours,7 days
+213,29-01-2024,67,Female,Guntakal,Wet Cough,Guaifenesin,100,Every 6 hours, 12 days
+214,30-01-2024,28,Female,Rayadug,Sinusitis,Amoxicillin,100,Every 4 hours,Until resolved
+215,31-01-2024,24,Female,Anantapur,Dry Cough,Dextromethorphan,40,Every 10 hours,3 days
+216,01-02-2024,18,Male,Kalyanadurgam,Ear Fungal Infection,Clotrimazole,200,Every 4 hours,3 days
+217,02-02-2024,57,Male,Rayadug,Headache,Ibuprofen,400,Every 4 hours,3 days
+218,03-02-2024,74,Male,Gooty,Sinusitis,Amoxicillin,500,Every 4 hours,Until resolved
+219,04-02-2024,38,Female,Rayadug,Ear Fungal Infection,Clotrimazole,200,Every 6 hours, 12 days
+220,05-02-2024,57,Male,Tadipatri,sore throat,Acetaminophen,500,Every 6 hours,2 days 
+221,06-02-2024,3,Male,Gooty,Wet Cough,Guaifenesin,20,Every 4 hours,As needed
+222,07-02-2024,56,Male,Pamidi,Ear pain,Analgesic ,500,Every 6 hours,2 days 
+223,08-02-2024,20,Male,Kalyanadurgam,sore throat,Acetaminophen,200,Every 4 hours,As needed
+224,09-02-2024,27,Female,Rayadug,Ear Fungal Infection,Clotrimazole,40,Every 6 hours,3 days
+225,10-02-2024,66,Female,Pamidi,Dry Cough,Dextromethorphan,20,Every 7 hours,7 days
+226,11-02-2024,5,Female,Kalyanadurgam,sore throat,Acetaminophen,40,Every 6 hours, 12 days
+227,12-02-2024,35,Female,Gooty,Headache,Ibuprofen,40,Every 7 hours,As needed
+228,13-02-2024,58,Female,Pamidi,sore throat,Acetaminophen,200,Every 4 hours,Until resolved
+229,14-02-2024,13,Male,Guntakal,sore throat,Acetaminophen,200,Every 10 hours,4 days
+230,15-02-2024,50,Male,Pamidi,Dry Cough,Dextromethorphan,500,Every 7 hours,7 days
+231,16-02-2024,63,Male,Pamidi,Nose Bleeding,Oxymetazoline (nasal spray),40,Every 6 hours,3 days
+232,17-02-2024,25,Male,Anantapur,Sinusitis,Amoxicillin,200,Every 10 hours,2 days 
+233,18-02-2024,11,Female,Pamidi,Nose Bleeding,Oxymetazoline (nasal spray),400,Every 4 hours,2 days 
+234,19-02-2024,41,Male,Pamidi,Headache,Ibuprofen,40,Every 4 hours,Until resolved
+235,20-02-2024,53,Female,Tadipatri,Sinusitis,Amoxicillin,10,Every 10 hours,Until resolved
+236,21-02-2024,21,Female,Kalyanadurgam,Vomitings,Ondansetron,10,Every 2 hours,4 days
+237,22-02-2024,68,Male,Tadipatri,Headache,Ibuprofen,100,Every 12 hours,7 days
+238,23-02-2024,13,Male,Guntakal,Headache,Ibuprofen,100,Every 7 hours,As needed
+239,24-02-2024,47,Female,Pamidi,Nose Bleeding,Oxymetazoline (nasal spray),10,Every 10 hours,3 days
+240,25-02-2024,30,Female,Anantapur,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 10 hours,3 days
+241,26-02-2024,4,Male,Rayadug,Ear Fungal Infection,Clotrimazole,10,Every 2 hours,2 days 
+242,27-02-2024,21,Male,Rayadug,Sinusitis,Amoxicillin,100,Every 6 hours,2 days 
+243,28-02-2024,50,Male,Rayadug,Dry Cough,Dextromethorphan,10,Every 4 hours,2 days 
+244,29-02-2024,69,Female,Guntakal,Headache,Ibuprofen,100,Every 7 hours,As needed
+245,01-03-2024,11,Male,Anantapur,Ear Bleeding,Ciprofloxacin (ear drops),100,Every 6 hours,7 days
+246,02-03-2024,46,Female,Rayadug,Dry Cough,Dextromethorphan,400,Every 7 hours,As needed
+247,03-03-2024,22,Male,Gooty,Headache,Ibuprofen,200,Every 4 hours,Until resolved
+248,04-03-2024,12,Female,Tadipatri,Vomitings,Ondansetron,20,Every 10 hours,4 days
+249,05-03-2024,68,Male,Gooty,Wet Cough,Guaifenesin,20,Every 10 hours,3 days
+250,06-03-2024,4,Female,Rayadug,Headache,Ibuprofen,100,Every 12 hours,7 days
+251,07-03-2024,27,Female,Anantapur,Nose Bleeding,Oxymetazoline (nasal spray),500,Every 4 hours,2 days 
+252,08-03-2024,23,Male,Rayadug,sore throat,Acetaminophen,200,Every 6 hours, 12 days
+253,09-03-2024,5,Female,Kalyanadurgam,Ear pain,Analgesic ,100,Every 4 hours,As needed
+254,10-03-2024,10,Male,Tadipatri,Wet Cough,Guaifenesin,40,Every 6 hours,As needed
+255,11-03-2024,66,Male,Anantapur,Ear Bleeding,Ciprofloxacin (ear drops),500,Every 6 hours,3 days
+256,12-03-2024,12,Male,Anantapur,Headache,Ibuprofen,20,Every 7 hours,As needed
+257,13-03-2024,8,Male,Kalyanadurgam,Nose Bleeding,Oxymetazoline (nasal spray),500,Every 2 hours,Until resolved
+258,14-03-2024,46,Male,Gooty,Dry Cough,Dextromethorphan,20,Every 7 hours,7 days
+259,15-03-2024,19,Female,Gooty,Ear pain,Analgesic ,100,Every 7 hours,7 days
+260,16-03-2024,13,Female,Rayadug,Ear Fungal Infection,Clotrimazole,200,Every 10 hours,As needed
+261,17-03-2024,25,Male,Gooty,Dry Cough,Dextromethorphan,10,Every 6 hours,7 days
+262,18-03-2024,74,Female,Anantapur,Wet Cough,Guaifenesin,20,Every 6 hours,4 days
+263,19-03-2024,46,Female,Pamidi,Sinusitis,Amoxicillin,400,Every 6 hours, 12 days
+264,20-03-2024,15,Male,Tadipatri,sore throat,Acetaminophen,200,Every 4 hours,4 days
+265,21-03-2024,58,Male,Pamidi,Sinusitis,Amoxicillin,100,Every 10 hours, 12 days
+266,22-03-2024,67,Male,Tadipatri,Sinusitis,Amoxicillin,100,Every 4 hours,2 days 
+267,23-03-2024,61,Male,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),40,Every 10 hours,Until resolved
+268,24-03-2024,26,Male,Anantapur,Wet Cough,Guaifenesin,10,Every 6 hours,4 days
+269,25-03-2024,26,Male,Tadipatri,sore throat,Acetaminophen,40,Every 7 hours,As needed
+270,26-03-2024,10,Male,Anantapur,Ear pain,Analgesic ,10,Every 2 hours,2 days 
+271,27-03-2024,74,Female,Tadipatri,Ear Bleeding,Ciprofloxacin (ear drops),400,Every 2 hours,4 days
+272,28-03-2024,27,Female,Rayadug,Ear Bleeding,Ciprofloxacin (ear drops),500,Every 12 hours,Until resolved
+273,29-03-2024,37,Female,Anantapur,Sinusitis,Amoxicillin,400,Every 2 hours,3 days
+274,30-03-2024,75,Male,Rayadug,Sinusitis,Amoxicillin,40,Every 12 hours,As needed
+275,31-03-2024,40,Male,Tadipatri,Ear Bleeding,Ciprofloxacin (ear drops),20,Every 4 hours,As needed
+276,01-04-2024,69,Female,Gooty,Ear pain,Analgesic ,100,Every 4 hours, 12 days
+277,02-04-2024,73,Female,Gooty,Nose Bleeding,Oxymetazoline (nasal spray),400,Every 2 hours,7 days
+278,03-04-2024,13,Female,Kalyanadurgam,Sinusitis,Amoxicillin,40,Every 6 hours,Until resolved
+279,04-04-2024,4,Female,Tadipatri,sore throat,Acetaminophen,100,Every 10 hours,3 days
+280,05-04-2024,68,Female,Kalyanadurgam,sore throat,Acetaminophen,200,Every 6 hours,7 days
+281,06-04-2024,11,Male,Gooty,Wet Cough,Guaifenesin,20,Every 4 hours,Until resolved
+282,07-04-2024,15,Male,Pamidi,Headache,Ibuprofen,10,Every 4 hours,4 days
+283,08-04-2024,45,Male,Rayadug,sore throat,Acetaminophen,100,Every 2 hours,3 days
+284,09-04-2024,50,Male,Gooty,Headache,Ibuprofen,200,Every 2 hours, 12 days
+285,10-04-2024,51,Male,Guntakal,Sinusitis,Amoxicillin,40,Every 4 hours,2 days 
+286,11-04-2024,58,Female,Pamidi,Ear Fungal Infection,Clotrimazole,20,Every 6 hours,3 days
+287,12-04-2024,11,Female,Gooty,Vomitings,Ondansetron,20,Every 4 hours,2 days 
+288,13-04-2024,11,Female,Rayadug,Nose Bleeding,Oxymetazoline (nasal spray),40,Every 7 hours,As needed
+289,14-04-2024,62,Male,Tadipatri,Nose Bleeding,Oxymetazoline (nasal spray),20,Every 12 hours,3 days
+290,15-04-2024,27,Female,Rayadug,Ear Bleeding,Ciprofloxacin (ear drops),100,Every 4 hours,4 days
+291,16-04-2024,44,Female,Gooty,Wet Cough,Guaifenesin,40,Every 4 hours,As needed
+292,17-04-2024,20,Female,Pamidi,Dry Cough,Dextromethorphan,200,Every 2 hours,As needed
+293,18-04-2024,40,Male,Pamidi,Dry Cough,Dextromethorphan,200,Every 6 hours,2 days 
+294,19-04-2024,7,Female,Gooty,sore throat,Acetaminophen,100,Every 2 hours,Until resolved
+295,20-04-2024,51,Female,Kalyanadurgam,Nose Bleeding,Oxymetazoline (nasal spray),200,Every 10 hours,3 days
+296,21-04-2024,9,Male,Tadipatri,Ear pain,Analgesic ,200,Every 7 hours,7 days
+297,22-04-2024,6,Female,Kalyanadurgam,Dry Cough,Dextromethorphan,100,Every 7 hours, 12 days
+298,23-04-2024,37,Male,Guntakal,Ear Fungal Infection,Clotrimazole,200,Every 4 hours,2 days 
+299,24-04-2024,43,Male,Rayadug,Ear Fungal Infection,Clotrimazole,200,Every 6 hours,4 days
+300,25-04-2024,42,Female,Gooty,sore throat,Acetaminophen,200,Every 6 hours,3 days
+301,26-04-2024,32,Male,Guntakal,Ear Fungal Infection,Clotrimazole,100,Every 4 hours,As needed
+302,27-04-2024,27,Male,Tadipatri,Dry Cough,Dextromethorphan,400,Every 12 hours,As needed
+303,28-04-2024,42,Male,Guntakal,Ear Fungal Infection,Clotrimazole,400,Every 2 hours,2 days 
+304,29-04-2024,19,Male,Anantapur,Nose Bleeding,Oxymetazoline (nasal spray),10,Every 4 hours,4 days
+305,30-04-2024,12,Female,Rayadug,Ear pain,Analgesic ,20,Every 6 hours,3 days
+306,01-05-2024,46,Female,Tadipatri,Headache,Ibuprofen,500,Every 10 hours,4 days
+307,02-05-2024,20,Female,Tadipatri,Ear pain,Analgesic ,40,Every 4 hours,Until resolved
+308,03-05-2024,23,Male,Kalyanadurgam,Nose Bleeding,Oxymetazoline (nasal spray),500,Every 6 hours, 12 days
+309,04-05-2024,69,Male,Gooty,Ear pain,Analgesic ,10,Every 10 hours,Until resolved
+310,05-05-2024,41,Male,Gooty,Nose Bleeding,Oxymetazoline (nasal spray),40,Every 7 hours,Until resolved
+311,06-05-2024,28,Male,Pamidi,Dry Cough,Dextromethorphan,200,Every 6 hours,Until resolved
+312,07-05-2024,23,Female,Rayadug,Dry Cough,Dextromethorphan,40,Every 12 hours,2 days 
+313,08-05-2024,22,Male,Guntakal,Vomitings,Ondansetron,40,Every 10 hours,Until resolved
+314,09-05-2024,9,Female,Rayadug,Ear Bleeding,Ciprofloxacin (ear drops),20,Every 10 hours,2 days 
+315,10-05-2024,41,Female,Anantapur,Sinusitis,Amoxicillin,500,Every 2 hours,As needed
+316,11-05-2024,37,Male,Anantapur,Ear Bleeding,Ciprofloxacin (ear drops),400,Every 7 hours,7 days
+317,12-05-2024,19,Male,Guntakal,Dry Cough,Dextromethorphan,20,Every 12 hours,As needed
+318,13-05-2024,4,Female,Pamidi,Headache,Ibuprofen,200,Every 2 hours, 12 days
+319,14-05-2024,25,Female,Tadipatri,Sinusitis,Amoxicillin,40,Every 7 hours,4 days
+320,15-05-2024,23,Female,Rayadug,Headache,Ibuprofen,100,Every 4 hours,4 days
+321,16-05-2024,34,Male,Pamidi,Ear pain,Analgesic ,40,Every 6 hours,7 days
+322,17-05-2024,13,Female,Kalyanadurgam,Nose Bleeding,Oxymetazoline (nasal spray),100,Every 12 hours,As needed
+323,18-05-2024,62,Male,Tadipatri,Vomitings,Ondansetron,100,Every 10 hours,3 days
+324,19-05-2024,31,Male,Rayadug,Nose Bleeding,Oxymetazoline (nasal spray),100,Every 10 hours,2 days 
+325,20-05-2024,24,Male,Pamidi,Sinusitis,Amoxicillin,100,Every 2 hours,4 days
+326,21-05-2024,33,Female,Rayadug,Wet Cough,Guaifenesin,200,Every 6 hours,As needed
+327,22-05-2024,71,Male,Pamidi,Dry Cough,Dextromethorphan,40,Every 4 hours, 12 days
+328,23-05-2024,15,Female,Pamidi,Headache,Ibuprofen,40,Every 2 hours, 12 days
+329,24-05-2024,12,Female,Tadipatri,Ear Fungal Infection,Clotrimazole,200,Every 10 hours,As needed
+330,25-05-2024,20,Female,Rayadug,Headache,Ibuprofen,100,Every 7 hours,As needed
+331,26-05-2024,36,Male,Guntakal,Headache,Ibuprofen,400,Every 2 hours, 12 days
+332,27-05-2024,33,Female,Rayadug,Headache,Ibuprofen,500,Every 4 hours,4 days
+333,28-05-2024,48,Female,Anantapur,Ear Fungal Infection,Clotrimazole,40,Every 4 hours,2 days 
+334,29-05-2024,53,Male,Tadipatri,sore throat,Acetaminophen,500,Every 6 hours,3 days
+335,30-05-2024,4,Female,Anantapur,Nose Bleeding,Oxymetazoline (nasal spray),500,Every 4 hours, 12 days
+336,31-05-2024,51,Female,Pamidi,Nose Bleeding,Oxymetazoline (nasal spray),20,Every 4 hours,3 days
+337,01-06-2024,43,Female,Rayadug,sore throat,Acetaminophen,40,Every 6 hours,3 days
+338,02-06-2024,8,Male,Gooty,Vomitings,Ondansetron,200,Every 7 hours,3 days
+339,03-06-2024,74,Male,Gooty,Vomitings,Ondansetron,400,Every 12 hours, 12 days
+340,04-06-2024,57,Male,Rayadug,Dry Cough,Dextromethorphan,100,Every 12 hours,As needed
+341,05-06-2024,42,Female,Guntakal,Nose Bleeding,Oxymetazoline (nasal spray),40,Every 4 hours, 12 days
+342,06-06-2024,29,Female,Gooty,Headache,Ibuprofen,500,Every 4 hours,7 days
+343,07-06-2024,42,Male,Gooty,Vomitings,Ondansetron,40,Every 10 hours,2 days 
+344,08-06-2024,22,Male,Rayadug,Nose Bleeding,Oxymetazoline (nasal spray),500,Every 12 hours,As needed
+345,09-06-2024,26,Female,Tadipatri,Ear Fungal Infection,Clotrimazole,200,Every 10 hours,4 days
+346,10-06-2024,31,Female,Pamidi,Headache,Ibuprofen,400,Every 4 hours,Until resolved
+347,11-06-2024,19,Male,Pamidi,Sinusitis,Amoxicillin,400,Every 4 hours,7 days
+348,12-06-2024,39,Female,Anantapur,Nose Bleeding,Oxymetazoline (nasal spray),40,Every 4 hours,2 days 
+349,13-06-2024,44,Female,Gooty,Sinusitis,Amoxicillin,400,Every 4 hours,4 days
+350,14-06-2024,31,Female,Guntakal,Ear pain,Analgesic ,100,Every 6 hours, 12 days
+351,15-06-2024,36,Male,Kalyanadurgam,Ear Fungal Infection,Clotrimazole,20,Every 12 hours,2 days 
+352,16-06-2024,31,Male,Guntakal,Dry Cough,Dextromethorphan,100,Every 2 hours, 12 days
+353,17-06-2024,36,Male,Guntakal,sore throat,Acetaminophen,200,Every 2 hours,Until resolved
+354,18-06-2024,22,Female,Gooty,sore throat,Acetaminophen,400,Every 6 hours,4 days
+355,19-06-2024,22,Male,Anantapur,Nose Bleeding,Oxymetazoline (nasal spray),500,Every 7 hours, 12 days
+356,20-06-2024,36,Female,Gooty,Dry Cough,Dextromethorphan,500,Every 4 hours,4 days
+357,21-06-2024,48,Female,Rayadug,Wet Cough,Guaifenesin,500,Every 7 hours,As needed
+358,22-06-2024,61,Female,Tadipatri,Sinusitis,Amoxicillin,40,Every 12 hours, 12 days
+359,23-06-2024,37,Female,Guntakal,Nose Bleeding,Oxymetazoline (nasal spray),200,Every 10 hours,7 days
+360,24-06-2024,12,Female,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 12 hours,As needed
+361,25-06-2024,72,Male,Kalyanadurgam,Dry Cough,Dextromethorphan,20,Every 10 hours,3 days
+362,26-06-2024,16,Female,Tadipatri,Ear Fungal Infection,Clotrimazole,20,Every 6 hours,4 days
+363,27-06-2024,62,Female,Rayadug,Ear Fungal Infection,Clotrimazole,40,Every 10 hours,7 days
+364,28-06-2024,51,Female,Rayadug,Ear pain,Analgesic ,200,Every 6 hours, 12 days
+365,29-06-2024,10,Female,Gooty,Ear Fungal Infection,Clotrimazole,40,Every 2 hours,2 days 
+366,30-06-2024,35,Male,Kalyanadurgam,Sinusitis,Amoxicillin,100,Every 2 hours,3 days
+367,01-07-2024,15,Female,Tadipatri,Headache,Ibuprofen,400,Every 12 hours,As needed
+368,02-07-2024,46,Female,Rayadug,Wet Cough,Guaifenesin,10,Every 12 hours,7 days
+369,03-07-2024,73,Male,Tadipatri,sore throat,Acetaminophen,10,Every 2 hours,Until resolved
+370,04-07-2024,27,Male,Pamidi,Nose Bleeding,Oxymetazoline (nasal spray),200,Every 4 hours,As needed
+371,05-07-2024,11,Male,Guntakal,Ear Bleeding,Ciprofloxacin (ear drops),10,Every 12 hours,Until resolved
+372,06-07-2024,48,Female,Tadipatri,Wet Cough,Guaifenesin,400,Every 4 hours, 12 days
+373,07-07-2024,11,Female,Kalyanadurgam,Ear Bleeding,Ciprofloxacin (ear drops),40,Every 6 hours,As needed
+374,08-07-2024,52,Male,Anantapur,Headache,Ibuprofen,100,Every 12 hours,3 days
+375,09-07-2024,37,Male,Anantapur,Wet Cough,Guaifenesin,100,Every 4 hours,Until resolved
+376,10-07-2024,65,Male,Anantapur,Wet Cough,Guaifenesin,20,Every 7 hours,As needed
+377,11-07-2024,66,Female,Anantapur,Ear Bleeding,Ciprofloxacin (ear drops),10,Every 6 hours,2 days 
+378,12-07-2024,43,Female,Guntakal,Ear Fungal Infection,Clotrimazole,400,Every 4 hours,Until resolved
+379,13-07-2024,70,Male,Anantapur,Dry Cough,Dextromethorphan,10,Every 4 hours,4 days
+380,14-07-2024,28,Male,Rayadug,Ear Fungal Infection,Clotrimazole,400,Every 4 hours,3 days
+381,15-07-2024,51,Female,Guntakal,Dry Cough,Dextromethorphan,400,Every 12 hours,2 days 
+382,16-07-2024,48,Male,Kalyanadurgam,Vomitings,Ondansetron,100,Every 4 hours,2 days 
+383,17-07-2024,8,Female,Pamidi,Vomitings,Ondansetron,40,Every 4 hours, 12 days
+384,18-07-2024,7,Female,Anantapur,Sinusitis,Amoxicillin,200,Every 12 hours,4 days
+385,19-07-2024,6,Male,Rayadug,Ear pain,Analgesic ,200,Every 7 hours,3 days
+386,20-07-2024,31,Male,Guntakal,Nose Bleeding,Oxymetazoline (nasal spray),10,Every 12 hours,2 days 
+387,21-07-2024,61,Male,Gooty,Nose Bleeding,Oxymetazoline (nasal spray),100,Every 4 hours,As needed
+388,22-07-2024,6,Female,Kalyanadurgam,Sinusitis,Amoxicillin,400,Every 12 hours, 12 days
+389,23-07-2024,44,Female,Rayadug,Ear Fungal Infection,Clotrimazole,100,Every 4 hours, 12 days
+390,24-07-2024,23,Male,Anantapur,Wet Cough,Guaifenesin,500,Every 4 hours,Until resolved
+391,25-07-2024,56,Female,Rayadug,Vomitings,Ondansetron,500,Every 4 hours,As needed
+392,26-07-2024,62,Female,Rayadug,Nose Bleeding,Oxymetazoline (nasal spray),400,Every 4 hours, 12 days
+393,27-07-2024,35,Male,Anantapur,Dry Cough,Dextromethorphan,500,Every 10 hours, 12 days
+394,28-07-2024,66,Female,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),20,Every 4 hours,4 days
+395,29-07-2024,19,Female,Pamidi,Ear Fungal Infection,Clotrimazole,100,Every 6 hours,4 days
+396,30-07-2024,68,Male,Gooty,Dry Cough,Dextromethorphan,400,Every 4 hours,7 days
+397,31-07-2024,47,Female,Kalyanadurgam,Dry Cough,Dextromethorphan,100,Every 4 hours,2 days 
+398,01-08-2024,64,Male,Anantapur,Wet Cough,Guaifenesin,500,Every 4 hours,7 days
+399,02-08-2024,62,Male,Anantapur,Ear pain,Analgesic ,20,Every 4 hours,As needed
+400,03-08-2024,37,Male,Kalyanadurgam,Dry Cough,Dextromethorphan,200,Every 4 hours,2 days 
+401,04-08-2024,37,Female,Kalyanadurgam,Dry Cough,Dextromethorphan,40,Every 7 hours,Until resolved
+402,05-08-2024,22,Female,Gooty,Dry Cough,Dextromethorphan,200,Every 4 hours,2 days 
+403,06-08-2024,19,Male,Rayadug,Ear Bleeding,Ciprofloxacin (ear drops),10,Every 6 hours,4 days
+404,07-08-2024,64,Male,Tadipatri,Sinusitis,Amoxicillin,10,Every 6 hours,As needed
+405,08-08-2024,15,Male,Anantapur,Ear Fungal Infection,Clotrimazole,400,Every 4 hours, 12 days
+406,09-08-2024,70,Female,Anantapur,sore throat,Acetaminophen,40,Every 7 hours,4 days
+407,10-08-2024,15,Female,Kalyanadurgam,Headache,Ibuprofen,400,Every 4 hours,2 days 
+408,11-08-2024,12,Male,Gooty,Dry Cough,Dextromethorphan,20,Every 10 hours,3 days
+409,12-08-2024,31,Male,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 12 hours,7 days
+410,13-08-2024,60,Female,Pamidi,Ear Bleeding,Ciprofloxacin (ear drops),500,Every 10 hours, 12 days
+411,14-08-2024,63,Female,Kalyanadurgam,sore throat,Acetaminophen,400,Every 12 hours,7 days
+412,15-08-2024,43,Male,Tadipatri,Ear Fungal Infection,Clotrimazole,200,Every 4 hours,7 days
+413,16-08-2024,17,Male,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),20,Every 12 hours, 12 days
+414,17-08-2024,29,Male,Tadipatri,Dry Cough,Dextromethorphan,100,Every 4 hours,7 days
+415,18-08-2024,35,Male,Kalyanadurgam,sore throat,Acetaminophen,400,Every 7 hours, 12 days
+416,19-08-2024,71,Male,Anantapur,Ear Bleeding,Ciprofloxacin (ear drops),10,Every 10 hours,7 days
+417,20-08-2024,73,Male,Guntakal,Sinusitis,Amoxicillin,20,Every 2 hours,Until resolved
+418,21-08-2024,16,Male,Tadipatri,Dry Cough,Dextromethorphan,400,Every 4 hours,2 days 
+419,22-08-2024,8,Male,Gooty,Ear Fungal Infection,Clotrimazole,100,Every 4 hours,3 days
+420,23-08-2024,10,Male,Anantapur,sore throat,Acetaminophen,40,Every 4 hours,7 days
+421,24-08-2024,40,Female,Guntakal,Vomitings,Ondansetron,10,Every 6 hours,2 days 
+422,25-08-2024,6,Female,Pamidi,Ear Fungal Infection,Clotrimazole,400,Every 4 hours,3 days
+423,26-08-2024,6,Female,Gooty,sore throat,Acetaminophen,500,Every 4 hours,3 days
+424,27-08-2024,75,Male,Pamidi,Dry Cough,Dextromethorphan,500,Every 7 hours, 12 days
+425,28-08-2024,50,Male,Guntakal,Vomitings,Ondansetron,400,Every 6 hours,4 days
+426,29-08-2024,33,Male,Tadipatri,Vomitings,Ondansetron,20,Every 4 hours,As needed
+427,30-08-2024,14,Male,Rayadug,Vomitings,Ondansetron,100,Every 4 hours,2 days 
+428,31-08-2024,9,Female,Guntakal,Vomitings,Ondansetron,40,Every 10 hours,3 days
+429,01-09-2024,33,Female,Guntakal,Ear pain,Analgesic ,10,Every 2 hours,2 days 
+430,02-09-2024,47,Male,Guntakal,Sinusitis,Amoxicillin,100,Every 4 hours,4 days
+431,03-09-2024,56,Male,Guntakal,Nose Bleeding,Oxymetazoline (nasal spray),200,Every 4 hours,3 days
+432,04-09-2024,53,Female,Anantapur,Ear pain,Analgesic ,200,Every 10 hours,Until resolved
+433,05-09-2024,71,Female,Tadipatri,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 12 hours,7 days
+434,06-09-2024,20,Female,Tadipatri,Dry Cough,Dextromethorphan,10,Every 4 hours,3 days
+435,07-09-2024,51,Female,Gooty,Nose Bleeding,Oxymetazoline (nasal spray),200,Every 6 hours, 12 days
+436,08-09-2024,11,Female,Tadipatri,Vomitings,Ondansetron,200,Every 2 hours,Until resolved
+437,09-09-2024,36,Male,Anantapur,Vomitings,Ondansetron,100,Every 2 hours,As needed
+438,10-09-2024,24,Male,Anantapur,Sinusitis,Amoxicillin,200,Every 6 hours,4 days
+439,11-09-2024,3,Male,Rayadug,Vomitings,Ondansetron,200,Every 2 hours, 12 days
+440,12-09-2024,30,Female,Kalyanadurgam,Vomitings,Ondansetron,10,Every 7 hours,As needed
+441,13-09-2024,70,Female,Tadipatri,Wet Cough,Guaifenesin,20,Every 7 hours,3 days
+442,14-09-2024,68,Female,Tadipatri,Ear Bleeding,Ciprofloxacin (ear drops),40,Every 2 hours,2 days 
+443,15-09-2024,32,Male,Gooty,Ear pain,Analgesic ,400,Every 12 hours,As needed
+444,16-09-2024,26,Female,Anantapur,Wet Cough,Guaifenesin,100,Every 2 hours,3 days
+445,17-09-2024,48,Female,Tadipatri,sore throat,Acetaminophen,20,Every 12 hours,7 days
+446,18-09-2024,63,Female,Tadipatri,Dry Cough,Dextromethorphan,500,Every 10 hours,7 days
+447,19-09-2024,8,Female,Tadipatri,Ear Fungal Infection,Clotrimazole,20,Every 12 hours,3 days
+448,20-09-2024,12,Male,Gooty,Dry Cough,Dextromethorphan,40,Every 7 hours,2 days 
+449,21-09-2024,9,Male,Pamidi,Vomitings,Ondansetron,500,Every 2 hours,Until resolved
+450,22-09-2024,19,Female,Gooty,Headache,Ibuprofen,10,Every 7 hours,3 days
+451,23-09-2024,4,Female,Guntakal,Ear pain,Analgesic ,40,Every 6 hours,2 days 
+452,24-09-2024,25,Female,Rayadug,Ear pain,Analgesic ,500,Every 6 hours,Until resolved
+453,25-09-2024,23,Male,Pamidi,Sinusitis,Amoxicillin,20,Every 7 hours,3 days
+454,26-09-2024,34,Female,Rayadug,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 2 hours,Until resolved
+455,27-09-2024,13,Male,Rayadug,Sinusitis,Amoxicillin,10,Every 7 hours,As needed
+456,28-09-2024,62,Male,Anantapur,Ear Fungal Infection,Clotrimazole,400,Every 7 hours,4 days
+457,29-09-2024,31,Male,Guntakal,Nose Bleeding,Oxymetazoline (nasal spray),40,Every 10 hours,7 days
+458,30-09-2024,24,Female,Anantapur,Vomitings,Ondansetron,100,Every 6 hours, 12 days
+459,01-10-2024,33,Female,Guntakal,Dry Cough,Dextromethorphan,100,Every 6 hours,Until resolved
+460,02-10-2024,71,Male,Pamidi,Dry Cough,Dextromethorphan,40,Every 6 hours,3 days
+461,03-10-2024,15,Male,Pamidi,Ear pain,Analgesic ,200,Every 4 hours,3 days
+462,04-10-2024,12,Male,Pamidi,Headache,Ibuprofen,400,Every 10 hours,3 days
+463,05-10-2024,20,Female,Pamidi,Ear Fungal Infection,Clotrimazole,500,Every 4 hours,Until resolved
+464,06-10-2024,36,Female,Kalyanadurgam,sore throat,Acetaminophen,200,Every 10 hours, 12 days
+465,07-10-2024,33,Male,Pamidi,Sinusitis,Amoxicillin,500,Every 6 hours,2 days 
+466,08-10-2024,48,Male,Rayadug,Wet Cough,Guaifenesin,20,Every 7 hours,As needed
+467,09-10-2024,53,Female,Pamidi,Ear Bleeding,Ciprofloxacin (ear drops),500,Every 2 hours,2 days 
+468,10-10-2024,4,Female,Guntakal,Ear Fungal Infection,Clotrimazole,200,Every 2 hours,As needed
+469,11-10-2024,51,Male,Rayadug,Nose Bleeding,Oxymetazoline (nasal spray),40,Every 12 hours,3 days
+470,12-10-2024,43,Male,Tadipatri,Ear Bleeding,Ciprofloxacin (ear drops),20,Every 2 hours,Until resolved
+471,13-10-2024,8,Male,Kalyanadurgam,Ear Bleeding,Ciprofloxacin (ear drops),40,Every 12 hours, 12 days
+472,14-10-2024,74,Male,Guntakal,Headache,Ibuprofen,40,Every 4 hours,Until resolved
+473,15-10-2024,57,Male,Rayadug,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 4 hours,Until resolved
+474,16-10-2024,42,Male,Anantapur,Vomitings,Ondansetron,200,Every 2 hours,Until resolved
+475,17-10-2024,29,Male,Kalyanadurgam,Nose Bleeding,Oxymetazoline (nasal spray),500,Every 6 hours,2 days 
+476,18-10-2024,42,Male,Rayadug,Sinusitis,Amoxicillin,40,Every 10 hours,Until resolved
+477,19-10-2024,22,Female,Gooty,Ear Fungal Infection,Clotrimazole,200,Every 6 hours,2 days 
+478,20-10-2024,26,Female,Tadipatri,Ear Bleeding,Ciprofloxacin (ear drops),400,Every 4 hours,As needed
+479,21-10-2024,31,Female,Gooty,Vomitings,Ondansetron,40,Every 4 hours,7 days
+480,22-10-2024,19,Male,Gooty,Headache,Ibuprofen,500,Every 2 hours,As needed
+481,23-10-2024,39,Female,Pamidi,Headache,Ibuprofen,100,Every 2 hours, 12 days
+482,24-10-2024,44,Female,Gooty,Sinusitis,Amoxicillin,100,Every 4 hours,4 days
+483,25-10-2024,31,Female,Guntakal,Ear pain,Analgesic ,10,Every 6 hours,4 days
+484,26-10-2024,36,Male,Tadipatri,Nose Bleeding,Oxymetazoline (nasal spray),40,Every 4 hours,7 days
+485,27-10-2024,31,Female,Pamidi,sore throat,Acetaminophen,400,Every 7 hours,As needed
+486,28-10-2024,36,Female,Guntakal,Vomitings,Ondansetron,500,Every 2 hours,3 days
+487,29-10-2024,22,Male,Guntakal,Ear pain,Analgesic ,40,Every 7 hours,2 days 
+488,30-10-2024,54,Female,Kalyanadurgam,Ear Bleeding,Ciprofloxacin (ear drops),500,Every 4 hours,7 days
+489,31-10-2024,41,Female,Guntakal,Sinusitis,Amoxicillin,10,Every 4 hours,2 days 
+490,01-11-2024,23,Female,Anantapur,Nose Bleeding,Oxymetazoline (nasal spray),100,Every 2 hours,7 days
+491,02-11-2024,54,Female,Guntakal,Dry Cough,Dextromethorphan,400,Every 7 hours,7 days
+492,03-11-2024,57,Female,Tadipatri,Vomitings,Ondansetron,40,Every 2 hours,Until resolved
+493,04-11-2024,33,Male,Guntakal,Ear pain,Analgesic ,200,Every 4 hours,2 days 
+494,05-11-2024,25,Male,Guntakal,Vomitings,Ondansetron,400,Every 12 hours,7 days
+495,06-11-2024,10,Male,Pamidi,Dry Cough,Dextromethorphan,500,Every 6 hours,4 days
+496,07-11-2024,52,Female,Guntakal,sore throat,Acetaminophen,10,Every 7 hours,3 days
+497,08-11-2024,48,Male,Anantapur,Nose Bleeding,Oxymetazoline (nasal spray),20,Every 2 hours,Until resolved
+498,09-11-2024,19,Male,Rayadug,Vomitings,Ondansetron,500,Every 7 hours,2 days 
+499,10-11-2024,45,Female,Tadipatri,Sinusitis,Amoxicillin,400,Every 4 hours,7 days
+500,11-11-2024,32,Male,Kalyanadurgam,Wet Cough,Guaifenesin,20,Every 7 hours, 12 days
+501,12-11-2024,11,Male,Guntakal,Ear Bleeding,Ciprofloxacin (ear drops),20,Every 4 hours,3 days
+502,13-11-2024,61,Female,Pamidi,Sinusitis,Amoxicillin,40,Every 2 hours,2 days 
+503,14-11-2024,72,Male,Guntakal,Headache,Ibuprofen,100,Every 10 hours,2 days 
+504,15-11-2024,6,Male,Kalyanadurgam,Headache,Ibuprofen,20,Every 4 hours,Until resolved
+505,16-11-2024,17,Male,Tadipatri,Nose Bleeding,Oxymetazoline (nasal spray),10,Every 12 hours, 12 days
+506,17-11-2024,12,Male,Guntakal,Wet Cough,Guaifenesin,10,Every 4 hours,As needed
+507,18-11-2024,50,Male,Pamidi,Dry Cough,Dextromethorphan,500,Every 4 hours,Until resolved
+508,19-11-2024,53,Male,Gooty,Headache,Ibuprofen,20,Every 7 hours, 12 days
+509,20-11-2024,53,Female,Pamidi,Dry Cough,Dextromethorphan,500,Every 6 hours,2 days 
+510,21-11-2024,72,Female,Gooty,Nose Bleeding,Oxymetazoline (nasal spray),400,Every 7 hours,7 days
+511,22-11-2024,48,Female,Anantapur,Nose Bleeding,Oxymetazoline (nasal spray),20,Every 4 hours,3 days
+512,23-11-2024,11,Female,Tadipatri,Nose Bleeding,Oxymetazoline (nasal spray),40,Every 4 hours,7 days
+513,24-11-2024,75,Female,Anantapur,sore throat,Acetaminophen,10,Every 2 hours,2 days 
+514,25-11-2024,58,Female,Gooty,Wet Cough,Guaifenesin,40,Every 4 hours,2 days 
+515,26-11-2024,6,Female,Anantapur,Wet Cough,Guaifenesin,40,Every 6 hours,2 days 
+516,27-11-2024,26,Female,Anantapur,Headache,Ibuprofen,20,Every 2 hours,7 days
+517,28-11-2024,75,Male,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),40,Every 4 hours,4 days
+518,29-11-2024,24,Male,Guntakal,Ear pain,Analgesic ,20,Every 4 hours,2 days 
+519,30-11-2024,49,Male,Guntakal,Wet Cough,Guaifenesin,500,Every 12 hours,2 days 
+520,01-12-2024,30,Male,Guntakal,Ear Bleeding,Ciprofloxacin (ear drops),100,Every 4 hours, 12 days
+521,02-12-2024,34,Female,Gooty,Dry Cough,Dextromethorphan,200,Every 4 hours, 12 days
+522,03-12-2024,50,Male,Rayadug,Headache,Ibuprofen,40,Every 4 hours, 12 days
+523,04-12-2024,24,Male,Kalyanadurgam,Nose Bleeding,Oxymetazoline (nasal spray),500,Every 12 hours,3 days
+524,05-12-2024,63,Male,Rayadug,Sinusitis,Amoxicillin,10,Every 10 hours,2 days 
+525,06-12-2024,50,Male,Pamidi,Wet Cough,Guaifenesin,500,Every 4 hours,2 days 
+526,07-12-2024,17,Male,Guntakal,Sinusitis,Amoxicillin,10,Every 4 hours,2 days 
+527,08-12-2024,50,Female,Kalyanadurgam,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 12 hours,4 days
+528,09-12-2024,36,Female,Rayadug,Ear Fungal Infection,Clotrimazole,500,Every 2 hours,2 days 
+529,10-12-2024,19,Female,Pamidi,Vomitings,Ondansetron,10,Every 4 hours,As needed
+530,11-12-2024,9,Male,Pamidi,Ear Fungal Infection,Clotrimazole,400,Every 2 hours,3 days
+531,12-12-2024,42,Female,Gooty,Dry Cough,Dextromethorphan,40,Every 2 hours,2 days 
+532,13-12-2024,17,Female,Guntakal,sore throat,Acetaminophen,40,Every 10 hours,4 days
+533,14-12-2024,69,Female,Kalyanadurgam,sore throat,Acetaminophen,10,Every 6 hours,2 days 
+534,15-12-2024,42,Female,Anantapur,Sinusitis,Amoxicillin,20,Every 10 hours,As needed
+535,16-12-2024,10,Female,Rayadug,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 6 hours, 12 days
+536,17-12-2024,13,Male,Anantapur,Wet Cough,Guaifenesin,400,Every 4 hours,As needed
+537,18-12-2024,55,Male,Anantapur,sore throat,Acetaminophen,500,Every 6 hours,4 days
+538,19-12-2024,60,Male,Pamidi,Ear Bleeding,Ciprofloxacin (ear drops),400,Every 4 hours, 12 days
+539,20-12-2024,37,Male,Gooty,Ear Fungal Infection,Clotrimazole,100,Every 2 hours,4 days
+540,21-12-2024,61,Female,Pamidi,Wet Cough,Guaifenesin,10,Every 6 hours,4 days
+541,22-12-2024,5,Male,Guntakal,Sinusitis,Amoxicillin,500,Every 6 hours,3 days
+542,23-12-2024,12,Female,Anantapur,Headache,Ibuprofen,400,Every 6 hours,2 days 
+543,24-12-2024,50,Female,Pamidi,Dry Cough,Dextromethorphan,40,Every 2 hours,7 days
+544,25-12-2024,74,Male,Gooty,Wet Cough,Guaifenesin,10,Every 2 hours,3 days
+545,26-12-2024,8,Female,Rayadug,Sinusitis,Amoxicillin,500,Every 7 hours,4 days
+546,27-12-2024,47,Male,Guntakal,Vomitings,Ondansetron,100,Every 6 hours,3 days
+547,28-12-2024,9,Female,Kalyanadurgam,Headache,Ibuprofen,500,Every 6 hours,Until resolved
+548,29-12-2024,19,Male,Tadipatri,Headache,Ibuprofen,400,Every 10 hours, 12 days
+549,30-12-2024,75,Female,Guntakal,Ear pain,Analgesic ,400,Every 7 hours, 12 days
+550,31-12-2024,9,Male,Pamidi,Sinusitis,Amoxicillin,20,Every 4 hours,As needed
+551,01-01-2025,57,Female,Kalyanadurgam,Ear pain,Analgesic ,20,Every 10 hours,7 days
+552,02-01-2025,45,Male,Tadipatri,Ear pain,Analgesic ,400,Every 4 hours,Until resolved
+553,03-01-2025,54,Female,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),500,Every 4 hours, 12 days
+554,04-01-2025,38,Female,Guntakal,sore throat,Acetaminophen,500,Every 6 hours,7 days
+555,05-01-2025,21,Female,Guntakal,Dry Cough,Dextromethorphan,200,Every 6 hours,Until resolved
+556,06-01-2025,40,Male,Gooty,Sinusitis,Amoxicillin,100,Every 4 hours,3 days
+557,07-01-2025,32,Male,Tadipatri,Ear pain,Analgesic ,500,Every 10 hours,2 days 
+558,08-01-2025,32,Male,Gooty,Dry Cough,Dextromethorphan,40,Every 4 hours,3 days
+559,09-01-2025,60,Male,Tadipatri,Headache,Ibuprofen,100,Every 6 hours,2 days 
+560,10-01-2025,4,Male,Anantapur,Vomitings,Ondansetron,10,Every 4 hours, 12 days
+561,11-01-2025,44,Male,Tadipatri,Vomitings,Ondansetron,200,Every 6 hours,7 days
+562,12-01-2025,69,Female,Kalyanadurgam,Ear pain,Analgesic ,400,Every 12 hours,2 days 
+563,13-01-2025,69,Female,Gooty,Vomitings,Ondansetron,200,Every 4 hours,Until resolved
+564,14-01-2025,26,Female,Anantapur,Ear pain,Analgesic ,20,Every 10 hours,Until resolved
+565,15-01-2025,63,Male,Tadipatri,Nose Bleeding,Oxymetazoline (nasal spray),40,Every 6 hours,2 days 
+566,16-01-2025,16,Female,Anantapur,Headache,Ibuprofen,20,Every 4 hours,7 days
+567,17-01-2025,49,Male,Guntakal,Vomitings,Ondansetron,20,Every 6 hours,7 days
+568,18-01-2025,60,Female,Rayadug,Headache,Ibuprofen,200,Every 4 hours,7 days
+569,19-01-2025,38,Male,Gooty,Dry Cough,Dextromethorphan,100,Every 10 hours,Until resolved
+570,20-01-2025,21,Male,Kalyanadurgam,sore throat,Acetaminophen,200,Every 4 hours,4 days
+571,21-01-2025,5,Female,Pamidi,Ear Bleeding,Ciprofloxacin (ear drops),20,Every 12 hours,4 days
+572,22-01-2025,17,Female,Pamidi,Ear Bleeding,Ciprofloxacin (ear drops),40,Every 4 hours,Until resolved
+573,23-01-2025,71,Female,Pamidi,Headache,Ibuprofen,10,Every 7 hours,As needed
+574,24-01-2025,44,Male,Anantapur,Ear Bleeding,Ciprofloxacin (ear drops),10,Every 2 hours,As needed
+575,25-01-2025,13,Female,Kalyanadurgam,sore throat,Acetaminophen,10,Every 4 hours,2 days 
+576,26-01-2025,72,Female,Kalyanadurgam,Headache,Ibuprofen,200,Every 4 hours,3 days
+577,27-01-2025,55,Male,Guntakal,Ear pain,Analgesic ,10,Every 6 hours,4 days
+578,28-01-2025,14,Female,Pamidi,Wet Cough,Guaifenesin,200,Every 7 hours,3 days
+579,29-01-2025,26,Male,Tadipatri,Headache,Ibuprofen,20,Every 4 hours,As needed
+580,30-01-2025,10,Female,Pamidi,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 12 hours,As needed
+581,31-01-2025,58,Male,Gooty,Vomitings,Ondansetron,100,Every 4 hours,2 days 
+582,01-02-2025,3,Male,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),40,Every 4 hours,Until resolved
+583,02-02-2025,46,Male,Pamidi,sore throat,Acetaminophen,500,Every 4 hours,4 days
+584,03-02-2025,13,Female,Pamidi,sore throat,Acetaminophen,100,Every 4 hours,Until resolved
+585,04-02-2025,12,Male,Rayadug,Ear Fungal Infection,Clotrimazole,500,Every 6 hours,4 days
+586,05-02-2025,58,Male,Pamidi,Nose Bleeding,Oxymetazoline (nasal spray),20,Every 6 hours,4 days
+587,06-02-2025,72,Male,Tadipatri,Dry Cough,Dextromethorphan,200,Every 2 hours,2 days 
+588,07-02-2025,21,Female,Anantapur,Wet Cough,Guaifenesin,40,Every 7 hours,As needed
+589,08-02-2025,61,Male,Gooty,sore throat,Acetaminophen,100,Every 12 hours,3 days
+590,09-02-2025,74,Male,Guntakal,Ear Fungal Infection,Clotrimazole,200,Every 10 hours,4 days
+591,10-02-2025,20,Male,Anantapur,Wet Cough,Guaifenesin,40,Every 12 hours,3 days
+592,11-02-2025,37,Male,Anantapur,Wet Cough,Guaifenesin,100,Every 7 hours,2 days 
+593,12-02-2025,37,Male,Kalyanadurgam,Dry Cough,Dextromethorphan,100,Every 6 hours,As needed
+594,13-02-2025,15,Male,Rayadug,Sinusitis,Amoxicillin,400,Every 7 hours,4 days
+595,14-02-2025,53,Female,Rayadug,Dry Cough,Dextromethorphan,100,Every 4 hours,7 days
+596,15-02-2025,58,Female,Tadipatri,Vomitings,Ondansetron,20,Every 4 hours,4 days
+597,16-02-2025,52,Female,Tadipatri,Nose Bleeding,Oxymetazoline (nasal spray),40,Every 10 hours,Until resolved
+598,17-02-2025,37,Male,Pamidi,Nose Bleeding,Oxymetazoline (nasal spray),500,Every 10 hours, 12 days
+599,18-02-2025,7,Female,Pamidi,Headache,Ibuprofen,500,Every 2 hours,7 days
+600,19-02-2025,46,Male,Pamidi,Sinusitis,Amoxicillin,200,Every 12 hours,Until resolved
+601,20-02-2025,13,Male,Rayadug,Vomitings,Ondansetron,500,Every 7 hours,As needed
+602,21-02-2025,14,Male,Rayadug,Ear Fungal Infection,Clotrimazole,200,Every 4 hours,2 days 
+603,22-02-2025,31,Male,Gooty,sore throat,Acetaminophen,500,Every 6 hours,As needed
+604,23-02-2025,13,Female,Rayadug,Nose Bleeding,Oxymetazoline (nasal spray),400,Every 12 hours,Until resolved
+605,24-02-2025,53,Male,Tadipatri,Headache,Ibuprofen,40,Every 12 hours,3 days
+606,25-02-2025,15,Female,Guntakal,Ear Fungal Infection,Clotrimazole,200,Every 6 hours,Until resolved
+607,26-02-2025,22,Male,Rayadug,Ear Fungal Infection,Clotrimazole,100,Every 2 hours,As needed
+608,27-02-2025,38,Female,Anantapur,Ear Fungal Infection,Clotrimazole,200,Every 2 hours,3 days
+609,28-02-2025,25,Female,Anantapur,Nose Bleeding,Oxymetazoline (nasal spray),200,Every 4 hours,3 days
+610,01-03-2025,16,Male,Gooty,Dry Cough,Dextromethorphan,200,Every 7 hours,As needed
+611,02-03-2025,20,Male,Anantapur,Dry Cough,Dextromethorphan,500,Every 12 hours, 12 days
+612,03-03-2025,63,Male,Rayadug,Wet Cough,Guaifenesin,100,Every 12 hours,4 days
+613,04-03-2025,60,Male,Guntakal,Nose Bleeding,Oxymetazoline (nasal spray),100,Every 4 hours,Until resolved
+614,05-03-2025,20,Male,Anantapur,Nose Bleeding,Oxymetazoline (nasal spray),10,Every 10 hours,3 days
+615,06-03-2025,45,Female,Anantapur,Ear pain,Analgesic ,100,Every 4 hours,2 days 
+616,07-03-2025,67,Male,Pamidi,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 12 hours,Until resolved
+617,08-03-2025,54,Male,Tadipatri,Dry Cough,Dextromethorphan,10,Every 7 hours,4 days
+618,09-03-2025,26,Male,Guntakal,Nose Bleeding,Oxymetazoline (nasal spray),400,Every 7 hours,7 days
+619,10-03-2025,66,Female,Rayadug,Ear pain,Analgesic ,100,Every 4 hours,4 days
+620,11-03-2025,22,Male,Tadipatri,Ear pain,Analgesic ,40,Every 10 hours,7 days
+621,12-03-2025,4,Female,Gooty,Ear Fungal Infection,Clotrimazole,20,Every 4 hours,Until resolved
+622,13-03-2025,4,Male,Guntakal,Vomitings,Ondansetron,10,Every 4 hours,4 days
+623,14-03-2025,15,Male,Pamidi,Ear Fungal Infection,Clotrimazole,500,Every 2 hours,2 days 
+624,15-03-2025,8,Male,Gooty,Sinusitis,Amoxicillin,20,Every 4 hours,Until resolved
+625,16-03-2025,44,Male,Kalyanadurgam,Dry Cough,Dextromethorphan,20,Every 4 hours, 12 days
+626,17-03-2025,15,Male,Tadipatri,Sinusitis,Amoxicillin,400,Every 4 hours,2 days 
+627,18-03-2025,35,Female,Guntakal,Wet Cough,Guaifenesin,20,Every 12 hours,7 days
+628,19-03-2025,6,Female,Tadipatri,Wet Cough,Guaifenesin,100,Every 10 hours,7 days
+629,20-03-2025,7,Female,Guntakal,Ear Fungal Infection,Clotrimazole,100,Every 2 hours,Until resolved
+630,21-03-2025,63,Male,Tadipatri,Wet Cough,Guaifenesin,200,Every 2 hours,Until resolved
+631,22-03-2025,35,Female,Anantapur,Sinusitis,Amoxicillin,500,Every 7 hours,3 days
+632,23-03-2025,22,Female,Gooty,Dry Cough,Dextromethorphan,100,Every 4 hours,4 days
+633,24-03-2025,37,Female,Pamidi,Headache,Ibuprofen,100,Every 10 hours,As needed
+634,25-03-2025,7,Female,Kalyanadurgam,Nose Bleeding,Oxymetazoline (nasal spray),40,Every 4 hours,Until resolved
+635,26-03-2025,7,Female,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),20,Every 2 hours,As needed
+636,27-03-2025,60,Female,Rayadug,Headache,Ibuprofen,40,Every 2 hours,Until resolved
+637,28-03-2025,73,Female,Kalyanadurgam,Vomitings,Ondansetron,100,Every 4 hours,3 days
+638,29-03-2025,15,Male,Guntakal,Ear pain,Analgesic ,500,Every 4 hours,3 days
+639,30-03-2025,73,Male,Anantapur,sore throat,Acetaminophen,20,Every 12 hours,Until resolved
+640,31-03-2025,17,Male,Guntakal,Ear pain,Analgesic ,200,Every 4 hours,3 days
+641,01-04-2025,64,Female,Rayadug,Headache,Ibuprofen,10,Every 4 hours,4 days
+642,02-04-2025,71,Male,Anantapur,Sinusitis,Amoxicillin,500,Every 4 hours,4 days
+643,03-04-2025,6,Female,Anantapur,Dry Cough,Dextromethorphan,40,Every 10 hours,Until resolved
+644,04-04-2025,11,Male,Tadipatri,Vomitings,Ondansetron,500,Every 12 hours,Until resolved
+645,05-04-2025,69,Male,Kalyanadurgam,Sinusitis,Amoxicillin,200,Every 4 hours,3 days
+646,06-04-2025,72,Female,Rayadug,Ear Fungal Infection,Clotrimazole,500,Every 7 hours,7 days
+647,07-04-2025,47,Female,Gooty,sore throat,Acetaminophen,400,Every 2 hours, 12 days
+648,08-04-2025,48,Female,Pamidi,sore throat,Acetaminophen,20,Every 6 hours,2 days 
+649,09-04-2025,8,Female,Anantapur,Headache,Ibuprofen,40,Every 4 hours,As needed
+650,10-04-2025,7,Male,Gooty,Dry Cough,Dextromethorphan,200,Every 7 hours, 12 days
+651,11-04-2025,63,Female,Gooty,Nose Bleeding,Oxymetazoline (nasal spray),20,Every 10 hours,4 days
+652,12-04-2025,22,Male,Tadipatri,sore throat,Acetaminophen,10,Every 4 hours, 12 days
+653,13-04-2025,65,Female,Tadipatri,Ear Fungal Infection,Clotrimazole,100,Every 7 hours,3 days
+654,14-04-2025,21,Female,Gooty,Vomitings,Ondansetron,400,Every 6 hours, 12 days
+655,15-04-2025,69,Male,Guntakal,sore throat,Acetaminophen,10,Every 4 hours,4 days
+656,16-04-2025,74,Female,Gooty,Ear Fungal Infection,Clotrimazole,200,Every 10 hours, 12 days
+657,17-04-2025,49,Male,Kalyanadurgam,Dry Cough,Dextromethorphan,500,Every 4 hours,7 days
+658,18-04-2025,38,Male,Pamidi,Wet Cough,Guaifenesin,40,Every 12 hours,Until resolved
+659,19-04-2025,21,Male,Kalyanadurgam,sore throat,Acetaminophen,100,Every 10 hours,7 days
+660,20-04-2025,50,Female,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),500,Every 4 hours, 12 days
+661,21-04-2025,39,Female,Tadipatri,Headache,Ibuprofen,100,Every 12 hours,As needed
+662,22-04-2025,21,Male,Pamidi,Dry Cough,Dextromethorphan,100,Every 12 hours,3 days
+663,23-04-2025,32,Female,Anantapur,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 12 hours,7 days
+664,24-04-2025,5,Male,Rayadug,Ear Fungal Infection,Clotrimazole,100,Every 10 hours, 12 days
+665,25-04-2025,59,Female,Tadipatri,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 4 hours,7 days
+666,26-04-2025,19,Male,Gooty,Dry Cough,Dextromethorphan,500,Every 4 hours,2 days 
+667,27-04-2025,57,Male,Pamidi,Sinusitis,Amoxicillin,500,Every 6 hours,7 days
+668,28-04-2025,71,Female,Gooty,Ear pain,Analgesic ,100,Every 4 hours,As needed
+669,29-04-2025,55,Female,Gooty,Wet Cough,Guaifenesin,10,Every 6 hours,Until resolved
+670,30-04-2025,74,Male,Anantapur,Vomitings,Ondansetron,400,Every 12 hours, 12 days
+671,01-05-2025,27,Female,Kalyanadurgam,Sinusitis,Amoxicillin,500,Every 4 hours, 12 days
+672,02-05-2025,49,Male,Rayadug,Vomitings,Ondansetron,100,Every 10 hours,7 days
+673,03-05-2025,57,Female,Guntakal,Vomitings,Ondansetron,400,Every 2 hours,7 days
+674,04-05-2025,43,Male,Rayadug,Ear Bleeding,Ciprofloxacin (ear drops),400,Every 12 hours, 12 days
+675,05-05-2025,67,Female,Tadipatri,Nose Bleeding,Oxymetazoline (nasal spray),400,Every 4 hours,4 days
+676,06-05-2025,35,Male,Tadipatri,Dry Cough,Dextromethorphan,100,Every 2 hours,4 days
+677,07-05-2025,15,Male,Tadipatri,Dry Cough,Dextromethorphan,100,Every 6 hours,2 days 
+678,08-05-2025,13,Female,Kalyanadurgam,Nose Bleeding,Oxymetazoline (nasal spray),200,Every 12 hours,As needed
+679,09-05-2025,65,Female,Kalyanadurgam,Nose Bleeding,Oxymetazoline (nasal spray),100,Every 4 hours,2 days 
+680,10-05-2025,74,Female,Guntakal,Dry Cough,Dextromethorphan,100,Every 6 hours, 12 days
+681,11-05-2025,24,Male,Kalyanadurgam,Dry Cough,Dextromethorphan,40,Every 6 hours, 12 days
+682,12-05-2025,75,Female,Guntakal,Ear Fungal Infection,Clotrimazole,200,Every 10 hours,7 days
+683,13-05-2025,33,Female,Guntakal,Ear pain,Analgesic ,40,Every 4 hours,3 days
+684,14-05-2025,36,Female,Gooty,sore throat,Acetaminophen,100,Every 7 hours,4 days
+685,15-05-2025,60,Female,Tadipatri,Vomitings,Ondansetron,200,Every 7 hours,Until resolved
+686,16-05-2025,52,Female,Gooty,sore throat,Acetaminophen,500,Every 6 hours, 12 days
+687,17-05-2025,8,Female,Gooty,Wet Cough,Guaifenesin,10,Every 4 hours,4 days
+688,18-05-2025,20,Female,Guntakal,Vomitings,Ondansetron,500,Every 12 hours,As needed
+689,19-05-2025,22,Male,Anantapur,Wet Cough,Guaifenesin,500,Every 10 hours,2 days 
+690,20-05-2025,4,Male,Kalyanadurgam,Nose Bleeding,Oxymetazoline (nasal spray),200,Every 10 hours,2 days 
+691,21-05-2025,55,Male,Anantapur,Wet Cough,Guaifenesin,500,Every 12 hours,Until resolved
+692,22-05-2025,54,Male,Tadipatri,sore throat,Acetaminophen,20,Every 10 hours,Until resolved
+693,23-05-2025,47,Female,Rayadug,sore throat,Acetaminophen,200,Every 2 hours,As needed
+694,24-05-2025,15,Male,Pamidi,Nose Bleeding,Oxymetazoline (nasal spray),200,Every 4 hours,Until resolved
+695,25-05-2025,58,Female,Rayadug,sore throat,Acetaminophen,10,Every 6 hours,As needed
+696,26-05-2025,23,Female,Guntakal,sore throat,Acetaminophen,100,Every 12 hours, 12 days
+697,27-05-2025,61,Male,Kalyanadurgam,Sinusitis,Amoxicillin,20,Every 6 hours,Until resolved
+698,28-05-2025,31,Male,Tadipatri,Wet Cough,Guaifenesin,400,Every 4 hours,As needed
+699,29-05-2025,42,Female,Guntakal,Ear Bleeding,Ciprofloxacin (ear drops),100,Every 6 hours,Until resolved
+700,30-05-2025,51,Male,Rayadug,Ear Bleeding,Ciprofloxacin (ear drops),40,Every 7 hours,As needed
+701,31-05-2025,29,Female,Gooty,Dry Cough,Dextromethorphan,200,Every 2 hours,7 days
+702,01-06-2025,39,Male,Gooty,Ear Fungal Infection,Clotrimazole,500,Every 4 hours,Until resolved
+703,02-06-2025,3,Female,Pamidi,Dry Cough,Dextromethorphan,10,Every 4 hours,As needed
+704,03-06-2025,29,Female,Guntakal,Dry Cough,Dextromethorphan,40,Every 6 hours,As needed
+705,04-06-2025,48,Male,Rayadug,Vomitings,Ondansetron,500,Every 4 hours,Until resolved
+706,05-06-2025,45,Male,Guntakal,Ear Fungal Infection,Clotrimazole,20,Every 7 hours,2 days 
+707,06-06-2025,37,Male,Gooty,Nose Bleeding,Oxymetazoline (nasal spray),100,Every 10 hours, 12 days
+708,07-06-2025,29,Female,Pamidi,Dry Cough,Dextromethorphan,10,Every 7 hours,3 days
+709,08-06-2025,46,Female,Tadipatri,Ear Fungal Infection,Clotrimazole,100,Every 6 hours,7 days
+710,09-06-2025,55,Male,Gooty,Wet Cough,Guaifenesin,200,Every 10 hours,7 days
+711,10-06-2025,28,Male,Rayadug,sore throat,Acetaminophen,400,Every 6 hours,3 days
+712,11-06-2025,26,Female,Pamidi,Dry Cough,Dextromethorphan,10,Every 4 hours,Until resolved
+713,12-06-2025,22,Female,Pamidi,Ear Fungal Infection,Clotrimazole,40,Every 4 hours,2 days 
+714,13-06-2025,10,Male,Gooty,Nose Bleeding,Oxymetazoline (nasal spray),10,Every 4 hours,4 days
+715,14-06-2025,53,Female,Rayadug,Ear Bleeding,Ciprofloxacin (ear drops),500,Every 6 hours,7 days
+716,15-06-2025,55,Female,Rayadug,sore throat,Acetaminophen,400,Every 2 hours,Until resolved
+717,16-06-2025,50,Male,Rayadug,Vomitings,Ondansetron,20,Every 4 hours,4 days
+718,17-06-2025,39,Male,Rayadug,Wet Cough,Guaifenesin,100,Every 4 hours,Until resolved
+719,18-06-2025,71,Male,Guntakal,Nose Bleeding,Oxymetazoline (nasal spray),100,Every 6 hours,3 days
+720,19-06-2025,26,Male,Rayadug,Vomitings,Ondansetron,500,Every 6 hours,4 days
+721,20-06-2025,27,Male,Rayadug,sore throat,Acetaminophen,200,Every 4 hours,As needed
+722,21-06-2025,38,Male,Gooty,Ear pain,Analgesic ,500,Every 4 hours,As needed
+723,22-06-2025,56,Female,Rayadug,Dry Cough,Dextromethorphan,500,Every 12 hours,4 days
+724,23-06-2025,11,Female,Kalyanadurgam,Ear pain,Analgesic ,10,Every 4 hours, 12 days
+725,24-06-2025,51,Female,Kalyanadurgam,Wet Cough,Guaifenesin,500,Every 4 hours,7 days
+726,25-06-2025,21,Male,Pamidi,Nose Bleeding,Oxymetazoline (nasal spray),100,Every 10 hours, 12 days
+727,26-06-2025,66,Female,Tadipatri,Ear Fungal Infection,Clotrimazole,20,Every 4 hours,As needed
+728,27-06-2025,27,Female,Rayadug,Vomitings,Ondansetron,200,Every 7 hours, 12 days
+729,28-06-2025,41,Female,Gooty,Nose Bleeding,Oxymetazoline (nasal spray),500,Every 7 hours,Until resolved
+730,29-06-2025,75,Male,Guntakal,Sinusitis,Amoxicillin,400,Every 10 hours,4 days
+731,30-06-2025,19,Male,Gooty,Ear pain,Analgesic ,10,Every 10 hours,2 days 
+732,01-07-2025,6,Female,Rayadug,Dry Cough,Dextromethorphan,20,Every 10 hours,3 days
+733,02-07-2025,43,Female,Rayadug,sore throat,Acetaminophen,20,Every 2 hours,Until resolved
+734,03-07-2025,51,Female,Pamidi,Ear Fungal Infection,Clotrimazole,500,Every 4 hours, 12 days
+735,04-07-2025,53,Male,Pamidi,Wet Cough,Guaifenesin,400,Every 4 hours,7 days
+736,05-07-2025,44,Male,Anantapur,sore throat,Acetaminophen,400,Every 12 hours,3 days
+737,06-07-2025,38,Male,Rayadug,Sinusitis,Amoxicillin,40,Every 4 hours,As needed
+738,07-07-2025,31,Female,Anantapur,Ear Bleeding,Ciprofloxacin (ear drops),10,Every 10 hours,3 days
+739,08-07-2025,72,Female,Kalyanadurgam,Sinusitis,Amoxicillin,10,Every 12 hours,4 days
+740,09-07-2025,55,Male,Guntakal,Ear Bleeding,Ciprofloxacin (ear drops),500,Every 2 hours,3 days
+741,10-07-2025,66,Male,Kalyanadurgam,Ear Fungal Infection,Clotrimazole,20,Every 4 hours,Until resolved
+742,11-07-2025,13,Female,Tadipatri,Ear Bleeding,Ciprofloxacin (ear drops),20,Every 4 hours,3 days
+743,12-07-2025,4,Female,Anantapur,Dry Cough,Dextromethorphan,40,Every 6 hours,As needed
+744,13-07-2025,28,Male,Rayadug,Sinusitis,Amoxicillin,200,Every 4 hours,As needed
+745,14-07-2025,74,Female,Pamidi,Headache,Ibuprofen,500,Every 4 hours,3 days
+746,15-07-2025,3,Female,Guntakal,Ear Fungal Infection,Clotrimazole,200,Every 4 hours,As needed
+747,16-07-2025,20,Male,Rayadug,Wet Cough,Guaifenesin,20,Every 4 hours, 12 days
+748,17-07-2025,62,Female,Guntakal,sore throat,Acetaminophen,500,Every 6 hours,7 days
+749,18-07-2025,40,Female,Pamidi,Vomitings,Ondansetron,400,Every 12 hours,2 days 
+750,19-07-2025,65,Male,Guntakal,Wet Cough,Guaifenesin,100,Every 6 hours,7 days
+751,20-07-2025,27,Male,Kalyanadurgam,Nose Bleeding,Oxymetazoline (nasal spray),400,Every 6 hours, 12 days
+752,21-07-2025,8,Female,Pamidi,Wet Cough,Guaifenesin,200,Every 4 hours,7 days
+753,22-07-2025,36,Female,Gooty,Sinusitis,Amoxicillin,200,Every 12 hours,As needed
+754,23-07-2025,42,Male,Pamidi,sore throat,Acetaminophen,40,Every 2 hours,3 days
+755,24-07-2025,36,Male,Tadipatri,Vomitings,Ondansetron,400,Every 10 hours,Until resolved
+756,25-07-2025,59,Female,Guntakal,Vomitings,Ondansetron,40,Every 4 hours, 12 days
+757,26-07-2025,12,Male,Anantapur,Sinusitis,Amoxicillin,200,Every 7 hours,4 days
+758,27-07-2025,30,Female,Guntakal,Ear pain,Analgesic ,100,Every 6 hours,3 days
+759,28-07-2025,41,Male,Tadipatri,Wet Cough,Guaifenesin,200,Every 4 hours,2 days 
+760,29-07-2025,74,Female,Anantapur,Ear Bleeding,Ciprofloxacin (ear drops),20,Every 4 hours, 12 days
+761,30-07-2025,34,Female,Anantapur,Headache,Ibuprofen,40,Every 12 hours,2 days 
+762,31-07-2025,48,Male,Tadipatri,Ear Bleeding,Ciprofloxacin (ear drops),40,Every 7 hours,3 days
+763,01-08-2025,57,Female,Anantapur,Vomitings,Ondansetron,40,Every 6 hours,4 days
+764,02-08-2025,14,Male,Anantapur,Headache,Ibuprofen,400,Every 4 hours,As needed
+765,03-08-2025,71,Male,Tadipatri,Vomitings,Ondansetron,20,Every 4 hours,7 days
+766,04-08-2025,58,Male,Kalyanadurgam,sore throat,Acetaminophen,40,Every 4 hours,3 days
+767,05-08-2025,34,Female,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),500,Every 2 hours,3 days
+768,06-08-2025,54,Male,Tadipatri,Nose Bleeding,Oxymetazoline (nasal spray),20,Every 6 hours,As needed
+769,07-08-2025,18,Female,Pamidi,Nose Bleeding,Oxymetazoline (nasal spray),40,Every 6 hours,As needed
+770,08-08-2025,3,Male,Guntakal,Nose Bleeding,Oxymetazoline (nasal spray),500,Every 4 hours, 12 days
+771,09-08-2025,7,Male,Pamidi,Sinusitis,Amoxicillin,500,Every 12 hours,7 days
+772,10-08-2025,22,Female,Kalyanadurgam,Ear Fungal Infection,Clotrimazole,400,Every 10 hours,3 days
+773,11-08-2025,73,Female,Anantapur,Dry Cough,Dextromethorphan,100,Every 7 hours,As needed
+774,12-08-2025,18,Female,Tadipatri,Vomitings,Ondansetron,200,Every 12 hours,As needed
+775,13-08-2025,59,Female,Anantapur,Headache,Ibuprofen,200,Every 7 hours,7 days
+776,14-08-2025,41,Female,Anantapur,Ear Fungal Infection,Clotrimazole,20,Every 12 hours,2 days 
+777,15-08-2025,48,Female,Tadipatri,Vomitings,Ondansetron,10,Every 6 hours,7 days
+778,16-08-2025,49,Female,Kalyanadurgam,Vomitings,Ondansetron,500,Every 4 hours, 12 days
+779,17-08-2025,75,Female,Tadipatri,Nose Bleeding,Oxymetazoline (nasal spray),20,Every 4 hours,4 days
+780,18-08-2025,20,Female,Tadipatri,Vomitings,Ondansetron,400,Every 4 hours,As needed
+781,19-08-2025,55,Male,Guntakal,Wet Cough,Guaifenesin,100,Every 12 hours,2 days 
+782,20-08-2025,3,Female,Tadipatri,Headache,Ibuprofen,500,Every 6 hours,4 days
+783,21-08-2025,28,Female,Tadipatri,Vomitings,Ondansetron,10,Every 6 hours,7 days
+784,22-08-2025,42,Female,Rayadug,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 4 hours,7 days
+785,23-08-2025,11,Female,Pamidi,Ear Bleeding,Ciprofloxacin (ear drops),40,Every 10 hours,3 days
+786,24-08-2025,8,Male,Pamidi,Headache,Ibuprofen,20,Every 2 hours,As needed
+787,25-08-2025,17,Male,Anantapur,Ear Fungal Infection,Clotrimazole,10,Every 12 hours, 12 days
+788,26-08-2025,44,Female,Tadipatri,Nose Bleeding,Oxymetazoline (nasal spray),500,Every 4 hours,2 days 
+789,27-08-2025,59,Male,Rayadug,Headache,Ibuprofen,20,Every 10 hours,3 days
+790,28-08-2025,39,Female,Tadipatri,Ear Bleeding,Ciprofloxacin (ear drops),40,Every 4 hours,3 days
+791,29-08-2025,75,Female,Tadipatri,Nose Bleeding,Oxymetazoline (nasal spray),400,Every 4 hours,7 days
+792,30-08-2025,45,Male,Gooty,Nose Bleeding,Oxymetazoline (nasal spray),100,Every 4 hours,As needed
+793,31-08-2025,24,Male,Kalyanadurgam,Ear Fungal Infection,Clotrimazole,10,Every 7 hours,4 days
+794,01-09-2025,53,Male,Tadipatri,sore throat,Acetaminophen,20,Every 12 hours,As needed
+795,02-09-2025,26,Female,Gooty,Nose Bleeding,Oxymetazoline (nasal spray),200,Every 10 hours,As needed
+796,03-09-2025,25,Female,Kalyanadurgam,Vomitings,Ondansetron,10,Every 6 hours,2 days 
+797,04-09-2025,16,Female,Rayadug,Wet Cough,Guaifenesin,500,Every 2 hours,3 days
+798,05-09-2025,46,Male,Guntakal,Headache,Ibuprofen,400,Every 10 hours,As needed
+799,06-09-2025,64,Female,Tadipatri,Vomitings,Ondansetron,40,Every 7 hours,2 days 
+800,07-09-2025,3,Female,Tadipatri,Ear Fungal Infection,Clotrimazole,40,Every 10 hours,As needed
+801,08-09-2025,48,Female,Anantapur,Headache,Ibuprofen,10,Every 6 hours, 12 days
+802,09-09-2025,70,Male,Pamidi,Wet Cough,Guaifenesin,400,Every 4 hours,7 days
+803,10-09-2025,47,Male,Guntakal,Wet Cough,Guaifenesin,500,Every 2 hours,2 days 
+804,11-09-2025,58,Male,Tadipatri,sore throat,Acetaminophen,40,Every 6 hours,4 days
+805,12-09-2025,18,Female,Tadipatri,Dry Cough,Dextromethorphan,40,Every 12 hours,3 days
+806,13-09-2025,55,Female,Guntakal,Vomitings,Ondansetron,400,Every 7 hours,As needed
+807,14-09-2025,51,Female,Anantapur,Headache,Ibuprofen,500,Every 4 hours,As needed
+808,15-09-2025,49,Female,Kalyanadurgam,Vomitings,Ondansetron,100,Every 6 hours,3 days
+809,16-09-2025,59,Male,Anantapur,Sinusitis,Amoxicillin,500,Every 2 hours,Until resolved
+810,17-09-2025,67,Female,Pamidi,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 12 hours,7 days
+811,18-09-2025,22,Male,Anantapur,Sinusitis,Amoxicillin,40,Every 10 hours,Until resolved
+812,19-09-2025,20,Male,Tadipatri,Vomitings,Ondansetron,400,Every 2 hours,4 days
+813,20-09-2025,7,Male,Rayadug,Headache,Ibuprofen,400,Every 2 hours,3 days
+814,21-09-2025,75,Male,Gooty,Ear Fungal Infection,Clotrimazole,40,Every 10 hours,4 days
+815,22-09-2025,32,Male,Rayadug,Ear Bleeding,Ciprofloxacin (ear drops),100,Every 4 hours,2 days 
+816,23-09-2025,26,Male,Guntakal,Dry Cough,Dextromethorphan,20,Every 4 hours,3 days
+817,24-09-2025,34,Female,Gooty,Ear Fungal Infection,Clotrimazole,400,Every 4 hours,Until resolved
+818,25-09-2025,36,Female,Tadipatri,Ear Fungal Infection,Clotrimazole,40,Every 4 hours,3 days
+819,26-09-2025,22,Male,Tadipatri,Ear pain,Analgesic ,100,Every 12 hours,2 days 
+820,27-09-2025,15,Male,Tadipatri,Ear Fungal Infection,Clotrimazole,100,Every 7 hours,As needed
+821,28-09-2025,32,Male,Anantapur,Ear Bleeding,Ciprofloxacin (ear drops),40,Every 10 hours,4 days
+822,29-09-2025,63,Male,Pamidi,Dry Cough,Dextromethorphan,400,Every 12 hours, 12 days
+823,30-09-2025,44,Female,Tadipatri,Ear Fungal Infection,Clotrimazole,400,Every 2 hours,2 days 
+824,01-10-2025,65,Female,Pamidi,sore throat,Acetaminophen,40,Every 7 hours,Until resolved
+825,02-10-2025,63,Male,Guntakal,Dry Cough,Dextromethorphan,500,Every 10 hours,4 days
+826,03-10-2025,50,Female,Gooty,Dry Cough,Dextromethorphan,400,Every 4 hours,4 days
+827,04-10-2025,45,Male,Rayadug,Dry Cough,Dextromethorphan,100,Every 4 hours,As needed
+828,05-10-2025,60,Male,Pamidi,Ear pain,Analgesic ,10,Every 7 hours, 12 days
+829,06-10-2025,57,Female,Anantapur,Sinusitis,Amoxicillin,200,Every 12 hours,4 days
+830,07-10-2025,5,Female,Anantapur,Ear Fungal Infection,Clotrimazole,500,Every 6 hours,3 days
+831,08-10-2025,69,Female,Kalyanadurgam,Headache,Ibuprofen,100,Every 7 hours,Until resolved
+832,09-10-2025,14,Male,Pamidi,Nose Bleeding,Oxymetazoline (nasal spray),10,Every 7 hours,7 days
+833,10-10-2025,9,Male,Guntakal,Ear pain,Analgesic ,10,Every 4 hours,As needed
+834,11-10-2025,17,Female,Pamidi,Wet Cough,Guaifenesin,500,Every 2 hours,3 days
+835,12-10-2025,30,Male,Rayadug,sore throat,Acetaminophen,20,Every 12 hours,7 days
+836,13-10-2025,23,Female,Pamidi,sore throat,Acetaminophen,20,Every 7 hours,3 days
+837,14-10-2025,56,Male,Anantapur,Nose Bleeding,Oxymetazoline (nasal spray),200,Every 12 hours,4 days
+838,15-10-2025,70,Male,Tadipatri,sore throat,Acetaminophen,40,Every 6 hours,4 days
+839,16-10-2025,63,Female,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),400,Every 6 hours,As needed
+840,17-10-2025,52,Female,Anantapur,Headache,Ibuprofen,40,Every 2 hours,7 days
+841,18-10-2025,75,Female,Rayadug,Nose Bleeding,Oxymetazoline (nasal spray),400,Every 6 hours, 12 days
+842,19-10-2025,55,Female,Tadipatri,Ear Fungal Infection,Clotrimazole,500,Every 2 hours,Until resolved
+843,20-10-2025,69,Male,Tadipatri,sore throat,Acetaminophen,20,Every 10 hours,As needed
+844,21-10-2025,13,Male,Kalyanadurgam,Vomitings,Ondansetron,200,Every 2 hours,3 days
+845,22-10-2025,57,Male,Gooty,Headache,Ibuprofen,500,Every 4 hours, 12 days
+846,23-10-2025,55,Male,Gooty,Ear pain,Analgesic ,10,Every 10 hours,Until resolved
+847,24-10-2025,18,Male,Anantapur,Ear pain,Analgesic ,200,Every 6 hours, 12 days
+848,25-10-2025,53,Female,Anantapur,Ear Bleeding,Ciprofloxacin (ear drops),20,Every 4 hours,7 days
+849,26-10-2025,41,Male,Rayadug,Ear Fungal Infection,Clotrimazole,400,Every 10 hours,3 days
+850,27-10-2025,69,Female,Kalyanadurgam,sore throat,Acetaminophen,400,Every 10 hours,3 days
+851,28-10-2025,31,Male,Gooty,Sinusitis,Amoxicillin,10,Every 4 hours,2 days 
+852,29-10-2025,67,Male,Guntakal,Dry Cough,Dextromethorphan,200,Every 7 hours,4 days
+853,30-10-2025,38,Male,Rayadug,sore throat,Acetaminophen,500,Every 10 hours,7 days
+854,31-10-2025,11,Male,Gooty,Nose Bleeding,Oxymetazoline (nasal spray),10,Every 10 hours, 12 days
+855,01-11-2025,16,Female,Kalyanadurgam,Ear Fungal Infection,Clotrimazole,20,Every 2 hours,7 days
+856,02-11-2025,22,Female,Guntakal,Ear Fungal Infection,Clotrimazole,500,Every 4 hours,4 days
+857,03-11-2025,17,Female,Rayadug,Nose Bleeding,Oxymetazoline (nasal spray),20,Every 6 hours,3 days
+858,04-11-2025,41,Male,Kalyanadurgam,Ear Bleeding,Ciprofloxacin (ear drops),20,Every 4 hours, 12 days
+859,05-11-2025,47,Female,Guntakal,Vomitings,Ondansetron,20,Every 6 hours,3 days
+860,06-11-2025,27,Male,Guntakal,Headache,Ibuprofen,20,Every 2 hours,3 days
+861,07-11-2025,69,Female,Guntakal,Ear Fungal Infection,Clotrimazole,20,Every 12 hours,7 days
+862,08-11-2025,71,Female,Guntakal,sore throat,Acetaminophen,40,Every 7 hours,4 days
+863,09-11-2025,48,Male,Gooty,Vomitings,Ondansetron,200,Every 7 hours,Until resolved
+864,10-11-2025,21,Female,Kalyanadurgam,Vomitings,Ondansetron,40,Every 7 hours,4 days
+865,11-11-2025,31,Female,Guntakal,Ear Fungal Infection,Clotrimazole,100,Every 10 hours,2 days 
+866,12-11-2025,60,Male,Kalyanadurgam,Vomitings,Ondansetron,500,Every 2 hours,2 days 
+867,13-11-2025,14,Female,Guntakal,Headache,Ibuprofen,200,Every 4 hours,7 days
+868,14-11-2025,48,Female,Rayadug,sore throat,Acetaminophen,100,Every 4 hours,3 days
+869,15-11-2025,3,Female,Gooty,Sinusitis,Amoxicillin,500,Every 4 hours,3 days
+870,16-11-2025,68,Male,Pamidi,Ear pain,Analgesic ,500,Every 10 hours,3 days
+871,17-11-2025,63,Female,Rayadug,Dry Cough,Dextromethorphan,200,Every 4 hours,As needed
+872,18-11-2025,21,Male,Anantapur,Headache,Ibuprofen,10,Every 6 hours,3 days
+873,19-11-2025,69,Female,Rayadug,Ear Bleeding,Ciprofloxacin (ear drops),100,Every 4 hours,7 days
+874,20-11-2025,29,Male,Kalyanadurgam,Ear Bleeding,Ciprofloxacin (ear drops),400,Every 12 hours, 12 days
+875,21-11-2025,19,Male,Gooty,Vomitings,Ondansetron,10,Every 7 hours, 12 days
+876,22-11-2025,4,Male,Tadipatri,Dry Cough,Dextromethorphan,400,Every 10 hours,4 days
+877,23-11-2025,65,Male,Anantapur,Dry Cough,Dextromethorphan,10,Every 2 hours,2 days 
+878,24-11-2025,32,Male,Kalyanadurgam,Wet Cough,Guaifenesin,10,Every 10 hours,2 days 
+879,25-11-2025,16,Male,Pamidi,Wet Cough,Guaifenesin,20,Every 7 hours,As needed
+880,26-11-2025,40,Male,Gooty,Dry Cough,Dextromethorphan,100,Every 4 hours,2 days 
+881,27-11-2025,57,Female,Anantapur,Wet Cough,Guaifenesin,500,Every 4 hours,As needed
+882,28-11-2025,65,Female,Rayadug,Vomitings,Ondansetron,400,Every 12 hours,4 days
+883,29-11-2025,33,Female,Rayadug,sore throat,Acetaminophen,500,Every 4 hours,7 days
+884,30-11-2025,52,Male,Pamidi,Nose Bleeding,Oxymetazoline (nasal spray),20,Every 2 hours,2 days 
+885,01-12-2025,62,Female,Pamidi,Headache,Ibuprofen,200,Every 4 hours,As needed
+886,02-12-2025,9,Female,Tadipatri,Ear Fungal Infection,Clotrimazole,20,Every 7 hours, 12 days
+887,03-12-2025,41,Female,Pamidi,Dry Cough,Dextromethorphan,500,Every 4 hours,3 days
+888,04-12-2025,61,Male,Rayadug,Wet Cough,Guaifenesin,400,Every 7 hours,As needed
+889,05-12-2025,58,Female,Tadipatri,Sinusitis,Amoxicillin,500,Every 4 hours,2 days 
+890,06-12-2025,45,Female,Pamidi,sore throat,Acetaminophen,10,Every 10 hours,As needed
+891,07-12-2025,4,Female,Rayadug,Wet Cough,Guaifenesin,100,Every 2 hours,Until resolved
+892,08-12-2025,44,Female,Anantapur,Dry Cough,Dextromethorphan,400,Every 7 hours,3 days
+893,09-12-2025,25,Female,Anantapur,Ear Bleeding,Ciprofloxacin (ear drops),10,Every 6 hours,As needed
+894,10-12-2025,20,Female,Anantapur,Ear Fungal Infection,Clotrimazole,100,Every 10 hours,4 days
+895,11-12-2025,51,Male,Rayadug,Nose Bleeding,Oxymetazoline (nasal spray),10,Every 7 hours,Until resolved
+896,12-12-2025,64,Male,Kalyanadurgam,Nose Bleeding,Oxymetazoline (nasal spray),500,Every 12 hours,Until resolved
+897,13-12-2025,69,Male,Kalyanadurgam,Wet Cough,Guaifenesin,400,Every 4 hours,As needed
+898,14-12-2025,34,Male,Anantapur,Ear Fungal Infection,Clotrimazole,20,Every 6 hours,2 days 
+899,15-12-2025,26,Male,Rayadug,Nose Bleeding,Oxymetazoline (nasal spray),500,Every 2 hours,2 days 
+900,16-12-2025,35,Male,Guntakal,Headache,Ibuprofen,200,Every 4 hours,4 days
+901,17-12-2025,25,Female,Guntakal,Sinusitis,Amoxicillin,10,Every 4 hours,4 days
+902,18-12-2025,63,Female,Tadipatri,Wet Cough,Guaifenesin,20,Every 4 hours,3 days
+903,19-12-2025,52,Male,Kalyanadurgam,Ear Fungal Infection,Clotrimazole,10,Every 7 hours,4 days
+904,20-12-2025,20,Male,Guntakal,Headache,Ibuprofen,100,Every 10 hours,2 days 
+905,21-12-2025,16,Male,Anantapur,Sinusitis,Amoxicillin,10,Every 2 hours,2 days 
+906,22-12-2025,55,Male,Anantapur,Wet Cough,Guaifenesin,400,Every 7 hours,As needed
+907,23-12-2025,14,Female,Guntakal,Wet Cough,Guaifenesin,100,Every 6 hours,7 days
+908,24-12-2025,40,Male,Guntakal,sore throat,Acetaminophen,100,Every 4 hours,As needed
+909,25-12-2025,3,Female,Gooty,Wet Cough,Guaifenesin,100,Every 4 hours,2 days 
+910,26-12-2025,45,Female,Guntakal,Ear Fungal Infection,Clotrimazole,500,Every 6 hours, 12 days
+911,27-12-2025,74,Female,Kalyanadurgam,Wet Cough,Guaifenesin,40,Every 4 hours,As needed
+912,28-12-2025,45,Male,Pamidi,Wet Cough,Guaifenesin,200,Every 2 hours,Until resolved
+913,29-12-2025,26,Male,Rayadug,Sinusitis,Amoxicillin,100,Every 7 hours,Until resolved
+914,30-12-2025,69,Female,Pamidi,Ear Bleeding,Ciprofloxacin (ear drops),10,Every 4 hours, 12 days
+915,31-12-2025,71,Male,Tadipatri,Ear Bleeding,Ciprofloxacin (ear drops),10,Every 7 hours,7 days
+916,01-01-2026,17,Female,Rayadug,Ear Bleeding,Ciprofloxacin (ear drops),20,Every 4 hours,7 days
+917,02-01-2026,44,Female,Pamidi,Vomitings,Ondansetron,200,Every 10 hours,As needed
+918,03-01-2026,15,Female,Kalyanadurgam,sore throat,Acetaminophen,400,Every 7 hours, 12 days
+919,04-01-2026,35,Female,Guntakal,Headache,Ibuprofen,400,Every 10 hours,2 days 
+920,05-01-2026,15,Female,Rayadug,Sinusitis,Amoxicillin,20,Every 7 hours,2 days 
+921,06-01-2026,52,Male,Tadipatri,Nose Bleeding,Oxymetazoline (nasal spray),20,Every 10 hours,Until resolved
+922,07-01-2026,40,Male,Pamidi,Sinusitis,Amoxicillin,100,Every 7 hours,3 days
+923,08-01-2026,24,Male,Tadipatri,Nose Bleeding,Oxymetazoline (nasal spray),200,Every 4 hours,7 days
+924,09-01-2026,44,Male,Tadipatri,Sinusitis,Amoxicillin,20,Every 2 hours,3 days
+925,10-01-2026,50,Female,Kalyanadurgam,Nose Bleeding,Oxymetazoline (nasal spray),500,Every 6 hours, 12 days
+926,11-01-2026,13,Female,Anantapur,Vomitings,Ondansetron,500,Every 10 hours, 12 days
+927,12-01-2026,47,Female,Tadipatri,Ear Bleeding,Ciprofloxacin (ear drops),20,Every 2 hours,3 days
+928,13-01-2026,4,Female,Kalyanadurgam,Headache,Ibuprofen,10,Every 7 hours,4 days
+929,14-01-2026,74,Female,Tadipatri,Vomitings,Ondansetron,100,Every 4 hours,7 days
+930,15-01-2026,7,Male,Rayadug,Sinusitis,Amoxicillin,100,Every 4 hours,2 days 
+931,16-01-2026,16,Female,Anantapur,Ear pain,Analgesic ,40,Every 2 hours,2 days 
+932,17-01-2026,38,Male,Rayadug,Ear Fungal Infection,Clotrimazole,20,Every 4 hours,4 days
+933,18-01-2026,49,Female,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),40,Every 12 hours,7 days
+934,19-01-2026,46,Male,Pamidi,Nose Bleeding,Oxymetazoline (nasal spray),20,Every 10 hours,As needed
+935,20-01-2026,25,Male,Guntakal,Ear pain,Analgesic ,500,Every 10 hours,7 days
+936,21-01-2026,72,Female,Tadipatri,Wet Cough,Guaifenesin,40,Every 4 hours, 12 days
+937,22-01-2026,70,Male,Anantapur,Ear Fungal Infection,Clotrimazole,500,Every 6 hours,7 days
+938,23-01-2026,47,Female,Guntakal,Dry Cough,Dextromethorphan,500,Every 12 hours,4 days
+939,24-01-2026,3,Female,Anantapur,sore throat,Acetaminophen,40,Every 7 hours,3 days
+940,25-01-2026,9,Female,Kalyanadurgam,Vomitings,Ondansetron,40,Every 4 hours,3 days
+941,26-01-2026,19,Male,Kalyanadurgam,Ear pain,Analgesic ,40,Every 2 hours,7 days
+942,27-01-2026,15,Female,Guntakal,Wet Cough,Guaifenesin,200,Every 7 hours, 12 days
+943,28-01-2026,71,Female,Kalyanadurgam,Sinusitis,Amoxicillin,200,Every 4 hours,2 days 
+944,29-01-2026,41,Female,Pamidi,Sinusitis,Amoxicillin,500,Every 12 hours,4 days
+945,30-01-2026,26,Male,Rayadug,Ear Fungal Infection,Clotrimazole,500,Every 7 hours,3 days
+946,31-01-2026,22,Female,Tadipatri,Sinusitis,Amoxicillin,10,Every 12 hours,Until resolved
+947,01-02-2026,62,Male,Rayadug,sore throat,Acetaminophen,40,Every 6 hours,3 days
+948,02-02-2026,65,Male,Anantapur,Wet Cough,Guaifenesin,200,Every 4 hours,As needed
+949,03-02-2026,52,Female,Gooty,Ear pain,Analgesic ,40,Every 2 hours,Until resolved
+950,04-02-2026,48,Male,Pamidi,Ear Bleeding,Ciprofloxacin (ear drops),100,Every 7 hours,2 days 
+951,05-02-2026,37,Female,Anantapur,sore throat,Acetaminophen,20,Every 10 hours,3 days
+952,06-02-2026,38,Male,Gooty,Ear Fungal Infection,Clotrimazole,20,Every 12 hours, 12 days
+953,07-02-2026,12,Male,Anantapur,Nose Bleeding,Oxymetazoline (nasal spray),400,Every 7 hours,4 days
+954,08-02-2026,42,Male,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),100,Every 10 hours,Until resolved
+955,09-02-2026,68,Male,Kalyanadurgam,Vomitings,Ondansetron,500,Every 4 hours, 12 days
+956,10-02-2026,56,Male,Guntakal,sore throat,Acetaminophen,400,Every 12 hours, 12 days
+957,11-02-2026,42,Male,Anantapur,Sinusitis,Amoxicillin,400,Every 4 hours,As needed
+958,12-02-2026,30,Female,Pamidi,Vomitings,Ondansetron,40,Every 4 hours,2 days 
+959,13-02-2026,12,Female,Pamidi,Headache,Ibuprofen,400,Every 2 hours,As needed
+960,14-02-2026,66,Male,Pamidi,Wet Cough,Guaifenesin,10,Every 10 hours,4 days
+961,15-02-2026,75,Male,Tadipatri,Ear pain,Analgesic ,100,Every 4 hours,3 days
+962,16-02-2026,13,Female,Rayadug,Nose Bleeding,Oxymetazoline (nasal spray),100,Every 7 hours,Until resolved
+963,17-02-2026,41,Female,Gooty,Dry Cough,Dextromethorphan,20,Every 2 hours,4 days
+964,18-02-2026,25,Female,Rayadug,Dry Cough,Dextromethorphan,20,Every 10 hours,4 days
+965,19-02-2026,62,Female,Guntakal,Ear pain,Analgesic ,10,Every 6 hours, 12 days
+966,20-02-2026,50,Female,Gooty,sore throat,Acetaminophen,40,Every 4 hours,4 days
+967,21-02-2026,56,Male,Tadipatri,Headache,Ibuprofen,100,Every 10 hours,3 days
+968,22-02-2026,68,Male,Tadipatri,Headache,Ibuprofen,100,Every 10 hours,Until resolved
+969,23-02-2026,56,Female,Tadipatri,Nose Bleeding,Oxymetazoline (nasal spray),100,Every 10 hours,7 days
+970,24-02-2026,33,Female,Anantapur,Wet Cough,Guaifenesin,200,Every 4 hours,7 days
+971,25-02-2026,19,Female,Pamidi,Headache,Ibuprofen,20,Every 2 hours,3 days
+972,26-02-2026,68,Male,Tadipatri,Wet Cough,Guaifenesin,400,Every 7 hours,As needed
+973,27-02-2026,36,Male,Pamidi,Sinusitis,Amoxicillin,500,Every 10 hours,7 days
+974,28-02-2026,20,Male,Guntakal,Ear Fungal Infection,Clotrimazole,400,Every 12 hours, 12 days
+975,01-03-2026,21,Male,Gooty,Headache,Ibuprofen,10,Every 4 hours,3 days
+976,02-03-2026,34,Male,Rayadug,Ear pain,Analgesic ,500,Every 12 hours,Until resolved
+977,03-03-2026,24,Male,Pamidi,sore throat,Acetaminophen,20,Every 7 hours, 12 days
+978,04-03-2026,56,Male,Anantapur,Nose Bleeding,Oxymetazoline (nasal spray),500,Every 10 hours,As needed
+979,05-03-2026,27,Female,Anantapur,Wet Cough,Guaifenesin,400,Every 4 hours,3 days
+980,06-03-2026,41,Male,Kalyanadurgam,Ear pain,Analgesic ,20,Every 2 hours,As needed
+981,07-03-2026,14,Male,Pamidi,Wet Cough,Guaifenesin,40,Every 6 hours, 12 days
+982,08-03-2026,74,Female,Guntakal,Vomitings,Ondansetron,10,Every 7 hours,4 days
+983,09-03-2026,24,Female,Pamidi,Sinusitis,Amoxicillin,200,Every 2 hours,4 days
+984,10-03-2026,75,Female,Rayadug,Ear pain,Analgesic ,400,Every 2 hours,4 days
+985,11-03-2026,46,Male,Pamidi,sore throat,Acetaminophen,400,Every 7 hours,7 days
+986,12-03-2026,40,Male,Anantapur,Ear Bleeding,Ciprofloxacin (ear drops),20,Every 12 hours, 12 days
+987,13-03-2026,22,Male,Tadipatri,Ear Bleeding,Ciprofloxacin (ear drops),400,Every 6 hours,Until resolved
+988,14-03-2026,41,Female,Gooty,Wet Cough,Guaifenesin,10,Every 7 hours,As needed
+989,15-03-2026,24,Male,Anantapur,Vomitings,Ondansetron,40,Every 2 hours,2 days 
+990,16-03-2026,14,Male,Rayadug,Wet Cough,Guaifenesin,100,Every 4 hours,4 days
+991,17-03-2026,11,Male,Tadipatri,Vomitings,Ondansetron,200,Every 10 hours,2 days 
+992,18-03-2026,3,Female,Tadipatri,Dry Cough,Dextromethorphan,400,Every 4 hours,4 days
+993,19-03-2026,54,Male,Kalyanadurgam,Ear Bleeding,Ciprofloxacin (ear drops),10,Every 4 hours,7 days
+994,20-03-2026,57,Female,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),200,Every 2 hours, 12 days
+995,21-03-2026,16,Female,Gooty,Wet Cough,Guaifenesin,100,Every 12 hours,7 days
+996,22-03-2026,32,Male,Anantapur,Ear Bleeding,Ciprofloxacin (ear drops),400,Every 12 hours,2 days 
+997,23-03-2026,65,Female,Anantapur,Ear pain,Analgesic ,400,Every 2 hours,7 days
+998,24-03-2026,25,Male,Rayadug,Ear Fungal Infection,Clotrimazole,10,Every 7 hours,As needed
+999,25-03-2026,67,Male,Kalyanadurgam,Ear Bleeding,Ciprofloxacin (ear drops),20,Every 10 hours, 12 days
+1000,26-03-2026,58,Female,Gooty,Ear Bleeding,Ciprofloxacin (ear drops),500,Every 6 hours,4 days
